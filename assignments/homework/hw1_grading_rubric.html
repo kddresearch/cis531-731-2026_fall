@@ -1,0 +1,275 @@
+<div style="font-family: Aptos, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; max-width: 900px; margin: 0px auto; line-height: 1.6; color: #2d3b45;">
+    <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #eeeeee; padding-bottom: 10px; margin-bottom: 30px; font-size: 0.9em; color: #666666;">
+        <div><a style="text-decoration: none; color: #666666;" href="https://k-state.instructure.com/courses/201513">Home</a> &raquo; <a style="text-decoration: none; color: #666666;" href="https://k-state.instructure.com/courses/201513/modules" data-api-endpoint="https://k-state.instructure.com/api/v1/courses/201513/modules" data-api-returntype="[Module]">Homework</a> &raquo; <span style="color: #512888;">HW 1 Grading Rubric</span></div>
+        <div><a style="text-decoration: none; color: #d64309;" href="https://github.com/kddresearch/cis531-731-2026_fall" target="_blank" rel="noopener">📝 Course Repository</a></div>
+    </div>
+    <div style="background-color: #fff8e1; border-width: 1px 1px 1px 5px; border-style: solid; border-color: #ffe0b2 #ffe0b2 #ffe0b2 #ff9800; padding: 15px; margin-bottom: 30px; border-radius: 4px;">
+        <h4 style="margin-top: 0; color: #e65100;"><strong>🎯 DevContainer &amp; Term Project Architecture Gate</strong></h4>
+        <p style="margin-bottom: 0; font-size: 0.95em;"><strong>Assignment:</strong> HW 1: DevContainer Bring-Up &amp; Term Project Architecture &mdash; <strong>Course:</strong> CIS 531/731 (Fall 2026) | <strong>Instructor:</strong> William H. Hsu.<br /><strong>Lineage &amp; Scope:</strong> Verifies PySpark 4 + Spark Web UI (port 4040), establishes team roster (1&ndash;3 students) and immutable track/task allocations (Track 1: ASR Live Stream vs. Track 2: VDB Text Corpora), sets the 3&ndash;4 sentence problem statement, and enforces GenAI audit compliance feeding MP 2 and PS 4.</p>
+    </div>
+    <div style="background: linear-gradient(135deg, #512888 0%, #3a2366 100%); padding: 30px; border-radius: 8px; color: white; margin-bottom: 30px; border-bottom: 5px solid #b7a57a;"><span style="font-size: 0.85em; background: rgba(255,255,255,0.2); padding: 4px 10px; border-radius: 4px;">Homework 1 &middot; Grading Rubric</span>
+        <h1 style="margin: 15px 0 5px 0; font-size: 2.2em;">HW 1: DevContainer Bring-Up &amp; Term Project Architecture Grading Rubric</h1>
+        <p style="margin: 0; font-size: 1.1em; color: #e6e2ef;">30-Point Normalized Scale Across Environment Verification (9 pts), Project Architecture &amp; Matrix Selection (18 pts), and GenAI Verification (3 pts)</p>
+    </div>
+    <div style="display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 40px; background-color: #f8f9fa; border-radius: 8px; padding: 20px; border: 1px solid #e0e0e0;">
+        <div style="flex: 1 1 0%; min-width: 150px;"><strong>💯 Total Value:</strong> <br />30 Points</div>
+        <div style="flex: 1 1 0%; min-width: 150px;"><strong>📅 Due Date:</strong> <br />Per Course Schedule</div>
+        <div style="flex: 1 1 0%; min-width: 150px;"><strong>📝 Submission:</strong> <br />Spark/Web UI Proof + Architecture &amp; <code>GenAI.pdf</code></div>
+        <div style="flex: 1 1 0%; min-width: 150px;"><strong>👥 Mode / Track:</strong> <br />1&ndash;3 Students &middot; ASR Live Stream or VDB Text Corpora</div>
+    </div>
+    <div style="margin-bottom: 40px;">
+        <h2 style="border-bottom: 2px solid #b7a57a; padding-bottom: 10px; color: #512888;">1. Scoring Breakdown (30 Points)</h2>
+        <div style="overflow-x: auto;">
+            <table style="width: 100%; border-collapse: collapse; font-size: 0.92em;">
+                <thead>
+                    <tr style="background-color: #512888; color: white;">
+                        <th style="padding: 10px; text-align: left; border: 1px solid #dddddd;">Section / Part</th>
+                        <th style="padding: 10px; text-align: left; border: 1px solid #dddddd;">Evaluation Category &amp; Core Deliverables</th>
+                        <th style="padding: 10px; text-align: center; border: 1px solid #dddddd;">Max Pts</th>
+                        <th style="padding: 10px; text-align: center; border: 1px solid #dddddd;">Weight</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>Part 1</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;">PySpark 4 &amp; Spark Web UI Proof (DataFrame <code>.show()</code> + port <code>4040</code> UI)</td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;"><strong>9 pts</strong></td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;">30%</td>
+                    </tr>
+                    <tr style="background-color: #fafafa;">
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>Part 2A</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;">Team Roster, Track, Category, &amp; Task Allocation (1&ndash;3 students; non-overlapping tasks)</td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;"><strong>11 pts</strong></td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;" rowspan="2">60% (18 pts)</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>Part 2B</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;">Coherent Problem Statement (3&ndash;4 sentences integrating track, category &amp; task pipeline)</td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;"><strong>7 pts</strong></td>
+                    </tr>
+                    <tr style="background-color: #fafafa;">
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>Part 3</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;">Generative AI Verification (<code>GenAI.pdf</code> log or explicit <code>"No GenAI Used"</code> statement)</td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;"><strong>3 pts</strong></td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;">10%</td>
+                    </tr>
+                    <tr style="background-color: #eef2f5; border-top: 2px solid #512888;">
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>TOTAL</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>Total HW 1 Score</strong></td>
+                        <td style="padding: 10px; text-align: center; color: #d64309; border: 1px solid #dddddd;"><strong>30 pts</strong></td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;"><strong>100%</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <div style="margin-bottom: 40px;">
+        <h2 style="border-bottom: 2px solid #b7a57a; padding-bottom: 10px; color: #512888;">2. Detailed Grading Criteria &amp; Anchor Tiers</h2>
+        <div style="background-color: #ffffff; border-width: 1px 1px 1px 5px; border-style: solid; border-color: #dddddd #dddddd #dddddd #512888; border-radius: 6px; padding: 20px; margin-bottom: 25px;">
+            <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px dashed #dddddd; padding-bottom: 10px; margin-bottom: 15px;">
+                <h3 style="margin: 0; color: #512888;">Part 1: Environment Verification &mdash; PySpark 4 &amp; Spark Web UI Proof</h3>
+                <span style="background-color: #e3f2fd; color: #0d47a1; padding: 4px 12px; border-radius: 12px; font-size: 0.9em;">9 Points (30%)</span>
+            </div>
+            <table style="width: 100%; border-collapse: collapse; font-size: 0.88em;">
+                <thead>
+                    <tr style="background-color: #f1f1f1;">
+                        <th style="padding: 8px; width: 18%; text-align: left; border: 1px solid #dddddd;">Tier</th>
+                        <th style="padding: 8px; width: 14%; text-align: center; border: 1px solid #dddddd;">Points</th>
+                        <th style="padding: 8px; text-align: left; border: 1px solid #dddddd;">Grading Anchor</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 8px; background-color: #e8f5e9; border: 1px solid #dddddd;"><strong>Full Marks</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;"><strong>9 pts</strong></td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">Screenshot clearly displays custom schema DataFrame <code>.show()</code> output alongside an active Spark Web UI (port <code>4040</code>) interface.</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px; border: 1px solid #dddddd;"><strong>Partial Credit</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;"><strong>4&ndash;8 pts</strong></td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">Screenshot is present and shows <code>.show()</code> output, but the Spark Web UI port 4040 is omitted or unverified.</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px; background-color: #ffebee; border: 1px solid #dddddd;"><strong>Insufficient</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;"><strong>0&ndash;3 pts</strong></td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">Missing verification artifact or invalid PySpark initialization output.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div style="background-color: #ffffff; border-width: 1px 1px 1px 5px; border-style: solid; border-color: #dddddd #dddddd #dddddd #512888; border-radius: 6px; padding: 20px; margin-bottom: 25px;">
+            <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px dashed #dddddd; padding-bottom: 10px; margin-bottom: 15px;">
+                <h3 style="margin: 0; color: #512888;">Part 2A: Project Architecture &amp; Matrix Selection &mdash; Roster, Track, Category, &amp; Task Allocation</h3>
+                <span style="background-color: #e3f2fd; color: #0d47a1; padding: 4px 12px; border-radius: 12px; font-size: 0.9em;">11 Points</span>
+            </div>
+            <table style="width: 100%; border-collapse: collapse; font-size: 0.88em;">
+                <thead>
+                    <tr style="background-color: #f1f1f1;">
+                        <th style="padding: 8px; width: 18%; text-align: left; border: 1px solid #dddddd;">Tier</th>
+                        <th style="padding: 8px; width: 14%; text-align: center; border: 1px solid #dddddd;">Points</th>
+                        <th style="padding: 8px; text-align: left; border: 1px solid #dddddd;">Grading Anchor</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 8px; background-color: #e8f5e9; border: 1px solid #dddddd;"><strong>Full Marks</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;"><strong>11 pts</strong></td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">Valid roster (1&ndash;3 students), single immutable track selected (<strong>Track 1: ASR Live Stream</strong> or <strong>Track 2: VDB Text Corpora</strong>), valid category mapping, and distinct task allocations per member (no overlapping duplicate tasks; shared tasks explicitly differentiate baseline vs. alternative models).</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px; border: 1px solid #dddddd;"><strong>Partial Credit</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;"><strong>6&ndash;10 pts</strong></td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">Minor omissions in task uniqueness or incomplete roster/category mapping.</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px; background-color: #ffebee; border: 1px solid #dddddd;"><strong>Insufficient</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;"><strong>0&ndash;5 pts</strong></td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">Missing track selection, overlapping unassigned tasks, or invalid architecture structure.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div style="background-color: #ffffff; border-width: 1px 1px 1px 5px; border-style: solid; border-color: #dddddd #dddddd #dddddd #512888; border-radius: 6px; padding: 20px; margin-bottom: 25px;">
+            <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px dashed #dddddd; padding-bottom: 10px; margin-bottom: 15px;">
+                <h3 style="margin: 0; color: #512888;">Part 2B: Project Architecture &amp; Matrix Selection &mdash; Coherent Problem Statement</h3>
+                <span style="background-color: #e3f2fd; color: #0d47a1; padding: 4px 12px; border-radius: 12px; font-size: 0.9em;">7 Points</span>
+            </div>
+            <table style="width: 100%; border-collapse: collapse; font-size: 0.88em;">
+                <thead>
+                    <tr style="background-color: #f1f1f1;">
+                        <th style="padding: 8px; width: 18%; text-align: left; border: 1px solid #dddddd;">Tier</th>
+                        <th style="padding: 8px; width: 14%; text-align: center; border: 1px solid #dddddd;">Points</th>
+                        <th style="padding: 8px; text-align: left; border: 1px solid #dddddd;">Grading Anchor</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 8px; background-color: #e8f5e9; border: 1px solid #dddddd;"><strong>Full Marks</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;"><strong>7 pts</strong></td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">Concise 3&ndash;4 sentence problem statement seamlessly integrating the chosen track, category, and assigned task pipeline.</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px; border: 1px solid #dddddd;"><strong>Partial Credit</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;"><strong>3&ndash;6 pts</strong></td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">Statement is present but vague, overly verbose, or omits track/task integration.</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px; background-color: #ffebee; border: 1px solid #dddddd;"><strong>Insufficient</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;"><strong>0&ndash;3 pts</strong></td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">Missing or incoherent problem statement.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div style="background-color: #ffffff; border-width: 1px 1px 1px 5px; border-style: solid; border-color: #dddddd #dddddd #dddddd #512888; border-radius: 6px; padding: 20px;">
+            <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px dashed #dddddd; padding-bottom: 10px; margin-bottom: 15px;">
+                <h3 style="margin: 0; color: #512888;">Part 3: Generative AI Verification &mdash; GenAI Audit &amp; Compliance</h3>
+                <span style="background-color: #e3f2fd; color: #0d47a1; padding: 4px 12px; border-radius: 12px; font-size: 0.9em;">3 Points (10%)</span>
+            </div>
+            <table style="width: 100%; border-collapse: collapse; font-size: 0.88em;">
+                <thead>
+                    <tr style="background-color: #f1f1f1;">
+                        <th style="padding: 8px; width: 18%; text-align: left; border: 1px solid #dddddd;">Tier</th>
+                        <th style="padding: 8px; width: 14%; text-align: center; border: 1px solid #dddddd;">Points</th>
+                        <th style="padding: 8px; text-align: left; border: 1px solid #dddddd;">Grading Anchor</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 8px; background-color: #e8f5e9; border: 1px solid #dddddd;"><strong>Full Marks</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;"><strong>3 pts</strong></td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">Includes valid <code>GenAI.pdf</code> interaction log or an explicit, compliant <code>"No GenAI Used"</code> statement.</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px; background-color: #ffebee; border: 1px solid #dddddd;"><strong>Insufficient / Missing</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;"><strong>0&ndash;1.5 pts</strong></td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">Missing audit log or unverified AI usage without attribution.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <div style="margin-bottom: 40px;">
+        <h2 style="border-bottom: 2px solid #b7a57a; padding-bottom: 10px; color: #512888;">3. Hard Invariant Gates &amp; Deductions</h2>
+        <div style="overflow-x: auto;">
+            <table style="width: 100%; border-collapse: collapse; font-size: 0.9em;">
+                <thead>
+                    <tr style="background-color: #f1f1f1; border-bottom: 2px solid #dddddd;">
+                        <th style="padding: 10px; text-align: left; width: 14%; border: 1px solid #dddddd;">Gate ID</th>
+                        <th style="padding: 10px; text-align: left; width: 26%; border: 1px solid #dddddd;">Invariant / Policy Rule</th>
+                        <th style="padding: 10px; text-align: left; width: 60%; border: 1px solid #dddddd;">Scoring Consequence if Violated</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>GATE-1</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>Spark Web UI (Port 4040)</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;">Omitting or failing to verify port <code>4040</code> alongside custom schema <code>.show()</code> output moves submission out of full credit into the <strong>4&ndash;8 pt</strong> partial range in Part 1.</td>
+                    </tr>
+                    <tr style="background-color: #fafafa;">
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>GATE-2</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>Track &amp; Task Allocation Integrity</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;">Missing track selection, overlapping unassigned tasks, or invalid architecture structure drops Part 2A to <strong>0&ndash;5 pts</strong>; missing/incoherent 3&ndash;4 sentence problem statement drops Part 2B to <strong>0&ndash;3 pts</strong>.</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>GATE-3</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>GenAI Audit Attestation</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;">Missing <code>GenAI.pdf</code> / <code>"No GenAI Used"</code> statement or unattributed AI usage caps Part 3 at <strong>0&ndash;1.5 pts</strong>.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <div style="margin-bottom: 40px;">
+        <h2 style="border-bottom: 2px solid #b7a57a; padding-bottom: 10px; color: #512888;">4. Canvas Comment Feedback Table Template</h2>
+        <p style="font-size: 0.94em;">Copy and populate the table below when entering grader feedback for HW 1:</p>
+        <div style="overflow-x: auto;">
+            <table style="width: 100%; border-collapse: collapse; font-family: 'Aptos', sans-serif; font-size: 14px;">
+                <thead>
+                    <tr style="background-color: #4b2e83; color: white;">
+                        <th style="padding: 10px; text-align: left; border: 1px solid #dddddd;">Evaluation Category</th>
+                        <th style="padding: 10px; text-align: center; border: 1px solid #dddddd;">Max Pts</th>
+                        <th style="padding: 10px; text-align: center; border: 1px solid #dddddd;">Awarded</th>
+                        <th style="padding: 10px; text-align: left; border: 1px solid #dddddd;">Specific Evaluative Feedback &amp; Notes</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 8px; border: 1px solid #dddddd;"><strong>Part 1: Environment Verification (PySpark 4 &amp; Port 4040 UI)</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">9</td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">[SCORE]</td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">[Insert feedback on Spark session output and Web UI proof]</td>
+                    </tr>
+                    <tr style="background-color: #f9f9f9;">
+                        <td style="padding: 8px; border: 1px solid #dddddd;"><strong>Part 2A: Roster, Track, Category &amp; Task Allocations</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">11</td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">[SCORE]</td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">[Insert feedback on track selection and matrix allocations]</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px; border: 1px solid #dddddd;"><strong>Part 2B: Coherent Problem Statement (3&ndash;4 Sentences)</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">7</td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">[SCORE]</td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">[Insert feedback on architectural pipeline clarity]</td>
+                    </tr>
+                    <tr style="background-color: #f9f9f9;">
+                        <td style="padding: 8px; border: 1px solid #dddddd;"><strong>Part 3: Generative AI Audit Log (GenAI.pdf / Attestation)</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">3</td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">[SCORE]</td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">[Insert feedback on audit log compliance]</td>
+                    </tr>
+                    <tr style="background-color: #4b2e83; color: white;">
+                        <td style="padding: 10px; border: 1px solid #dddddd;">TOTAL SCORE</td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;">30</td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;">[TOTAL]/30</td>
+                        <td>Final Grade Assessment &amp; Next Steps for MP 2 / PS 4</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <div style="background-color: #eef2f5; padding: 20px 30px; border-top: 2px solid #b7a57a; text-align: center; font-size: 14px; line-height: 1.8; border-radius: 6px; margin-bottom: 25px;"><strong style="color: #512888; display: block; margin-bottom: 5px;">CIS 531 / 731 Term Project &amp; DevContainer Ecosystem</strong> <a style="color: #512888; text-decoration: none;" href="https://k-state.instructure.com/courses/201513/pages/term-project-guidelines" data-api-endpoint="https://k-state.instructure.com/api/v1/courses/201513/pages/term-project-guidelines" data-api-returntype="Page">Guidelines</a> &nbsp;|&nbsp; <a style="color: #512888; text-decoration: none;" href="https://k-state.instructure.com/courses/201513/pages/term-project-taxonomy" data-api-endpoint="https://k-state.instructure.com/api/v1/courses/201513/pages/term-project-taxonomy" data-api-returntype="Page">3x5x5 Taxonomy</a> &nbsp;|&nbsp; <a style="color: #512888; text-decoration: none;" href="https://k-state.instructure.com/courses/201513/pages/generative-ai-kit" data-api-endpoint="https://k-state.instructure.com/api/v1/courses/201513/pages/generative-ai-kit" data-api-returntype="Page">GenAI Kit</a></div>
+    <div style="margin-top: 20px;"><a style="display: block; width: auto; background-color: #f8f9fa; color: #444444; padding: 15px; text-align: center; text-decoration: none; border-radius: 8px; margin-bottom: 15px; font-size: 1.1em; border: 1px solid #cccccc;" href="https://k-state.instructure.com/courses/201513"> 🏠 Return to Course Home </a>
+        <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;"><a style="flex: 1 1 0%; max-width: 250px; background-color: #f0f0f0; color: #444444; border-radius: 8px; display: flex; align-items: center; justify-content: center; text-decoration: none; font-size: 1.05em; padding: 10px; border: 1px solid #dddddd;" title="Up to Module" href="https://k-state.instructure.com/courses/201513/modules" data-api-endpoint="https://k-state.instructure.com/api/v1/courses/201513/modules" data-api-returntype="[Module]"> <span style="font-size: 1.2em; margin-right: 8px;">⬆️</span> Course Modules </a> <a style="flex: 1 1 0%; max-width: 250px; background-color: #f0f0f0; color: #444444; border-radius: 8px; display: flex; align-items: center; justify-content: center; text-decoration: none; font-size: 1.05em; padding: 10px; border: 1px solid #dddddd;" title="Term Project Guidelines" href="https://k-state.instructure.com/courses/201513/pages/term-project-guidelines" data-api-endpoint="https://k-state.instructure.com/api/v1/courses/201513/pages/term-project-guidelines" data-api-returntype="Page"> <span style="font-size: 1.2em; margin-right: 8px;">⏫</span> Project Hub </a></div>
+    </div>
+</div>
