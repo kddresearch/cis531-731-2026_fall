@@ -1,7 +1,7 @@
 <!--
 yaml_schema_version: "2.2"
-document_version: "3.4"
-document_last_updated_date: "2026-11-16"
+document_version: "3.5"
+document_last_updated_date: "2026-12-05"
 -->
 
 <br>
@@ -91,10 +91,12 @@ All Teaching Assistants and GRAs operating in this repository fall under the KDD
 <summary><b>Click to expand: Course Repository Template Directory Tree</b></summary>
 
 ```
-Folder PATH listing for volume Windows
-Volume serial number is 60E2-4FEF
+Folder PATH listing for volume OS
+Volume serial number is DC87-33C6
 C:.
-|   propagation_log.txt
+|   propagation_log_G.txt
+|   propagation_log_H.txt
+|   propagation_log_I.txt
 |   README.md
 |   structure_dump.txt
 |   
@@ -164,6 +166,8 @@ C:.
 |   |       lab08.ipynb
 |   |       lab10.ipynb
 |   |       lab11.ipynb
+|   |       lab11b.ipynb
+|   |       lab12.ipynb
 |   |       lab5.ipynb
 |   |       lab6.ipynb
 |   |       lab7.ipynb
@@ -188,10 +192,13 @@ C:.
 |   |       mp2_devcontainer_deployment_manifest_verification.html
 |   |       mp2_devcontainer_deployment_manifest_verification.md
 |   |       mp2_grading_rubric.md
+|   |       mp2_model_solution.ipynb
 |   |       mp3_grading_rubric.md
+|   |       mp3_model_solution.ipynb
 |   |       mp3_real_time_asr_vector_database_ingestion.html
 |   |       mp3_real_time_asr_vector_database_ingestion.md
 |   |       mp5_grading_rubric.md
+|   |       mp5_model_solution.ipynb
 |   |       mp5_structured_streaming.html
 |   |       mp5_structured_streaming.md
 |   |       mp7_genre_classification.html
@@ -267,6 +274,11 @@ C:.
 |       lecture_32.md
 |       lecture_33.md
 |       lecture_34.md
+|       lecture_35.md
+|       lecture_36.md
+|       lecture_37.md
+|       lecture_38.md
+|       lecture_39.md
 |       lecture_template.md
 |       README.md
 |       
@@ -412,7 +424,9 @@ C:.
 |   |       
 |   \---repo_structures
 |           directory_README_academic_template.md
+|           modules_index_README_template.md
 |           module_README_template.md
+|           phases_index_README_template.md
 |           phase_README_template.md
 |           
 \---term_project
@@ -422,12 +436,9 @@ C:.
     |       Dockerfile
     |       
     +---obtain
-    |   |   fetch_term_project_corpus.py
-    |   |   README.md
-    |   |   
-    |   \---data
-    |       \---raw_corpus
-    |           \---texts
+    |       fetch_term_project_corpus.py
+    |       README.md
+    |       
     \---rubrics
             ps4_proposal_feedback_rubric.md            
 ```
