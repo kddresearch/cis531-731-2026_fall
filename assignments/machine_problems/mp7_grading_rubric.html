@@ -1,0 +1,378 @@
+<div style="font-family: Aptos, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; max-width: 900px; margin: 0px auto; line-height: 1.6; color: #2d3b45;">
+    <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #eeeeee; padding-bottom: 10px; margin-bottom: 30px; font-size: 0.9em; color: #666666;">
+        <div><a style="text-decoration: none; color: #666666;" href="https://k-state.instructure.com/courses/201513">Home</a> &raquo; <a style="text-decoration: none; color: #666666;" href="https://k-state.instructure.com/courses/201513/modules" data-api-endpoint="https://k-state.instructure.com/api/v1/courses/201513/modules" data-api-returntype="[Module]">Machine Problems</a> &raquo; <span style="color: #512888;">MP 7 Grading Rubric</span></div>
+        <div><a style="text-decoration: none; color: #d64309;" href="https://github.com/kddresearch/cis531-731-2026_fall" target="_blank" rel="noopener">📝 Course Repository</a></div>
+    </div>
+    <div style="background-color: #fff8e1; border-width: 1px 1px 1px 5px; border-style: solid; border-color: #ffe0b2 #ffe0b2 #ffe0b2 #ff9800; padding: 15px; margin-bottom: 30px; border-radius: 4px;">
+        <h4 style="margin-top: 0; color: #e65100;"><strong>🎯 Draft Rubric for Primary Architect (Neon) Second-Pass Refinement &amp; Project Adaptation</strong></h4>
+        <p style="margin-bottom: 0; font-size: 0.95em;"><strong>Assignment:</strong> MP 7: Few-Shot Trope/Genre Classification (GenAI) &mdash; <strong>Course:</strong> CIS 531/731 (Fall 2026) | <strong>Instructor:</strong> William H. Hsu.<br /><strong>Lineage &amp; Scope:</strong> Draft rubric designed to adapt to each student's designated term project when detectable, recognize compliant use of Generative AI Kit v2 or v3 (including tollbooth prompts) as well as non-kit AI or original work without guardrail circumvention, enforce the spirit of the rules with grader discretion, and prepare a second-pass rewrite by the primary Architect (Neon) subsuming general criteria for Assignments 7&ndash;12 without moving goalposts on Assignments 1&ndash;6 or locking downstream assignments into the single reference project.</p>
+    </div>
+    <div style="background: linear-gradient(135deg, #512888 0%, #3a2366 100%); padding: 30px; border-radius: 8px; color: white; margin-bottom: 30px; border-bottom: 5px solid #b7a57a;"><span style="font-size: 0.85em; background: rgba(255,255,255,0.2); padding: 4px 10px; border-radius: 4px;">Machine Problem 7 &middot; Draft Grading Rubric (Second-Pass Ready)</span>
+        <h1 style="margin: 15px 0 5px 0; font-size: 2.2em;">MP 7: Few-Shot Trope/Genre Classification (GenAI) Grading Rubric</h1>
+        <p style="margin: 0; font-size: 1.1em; color: #e6e2ef;">30-Point Scale with Project-Adaptive Evaluation, Spirit-of-the-Rule Discretion, and Named Constraint Violation Reporting</p>
+    </div>
+    <div style="display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 40px; background-color: #f8f9fa; border-radius: 8px; padding: 20px; border: 1px solid #e0e0e0;">
+        <div style="flex: 1 1 0%; min-width: 150px;"><strong>💯 Total Value:</strong> <br />30 Points</div>
+        <div style="flex: 1 1 0%; min-width: 150px;"><strong>📅 Due Date:</strong> <br />Per Course Schedule</div>
+        <div style="flex: 1 1 0%; min-width: 150px;"><strong>📝 Submission:</strong> <br /><code>report.md</code> (&le;3 pp), <code>protocol.md</code>, <code>.ipynb</code>, <code>predictions.jsonl</code>, <code>GenAI.pdf</code></div>
+        <div style="flex: 1 1 0%; min-width: 150px;"><strong>👥 Mode / Track:</strong> <br />Individual &middot; Project-Adaptive (531/731)</div>
+    </div>
+    <div style="margin-bottom: 40px;">
+        <h2 style="border-bottom: 2px solid #b7a57a; padding-bottom: 10px; color: #512888;">1. Scoring Breakdown (30 Points)</h2>
+        <div style="overflow-x: auto;">
+            <table style="width: 100%; border-collapse: collapse; font-size: 0.92em;">
+                <thead>
+                    <tr style="background-color: #512888; color: white;">
+                        <th style="padding: 10px; text-align: left; border: 1px solid #dddddd;">Section / Part</th>
+                        <th style="padding: 10px; text-align: left; border: 1px solid #dddddd;">Evaluation Category &amp; Core Deliverables</th>
+                        <th style="padding: 10px; text-align: center; border: 1px solid #dddddd;">Max Pts</th>
+                        <th style="padding: 10px; text-align: center; border: 1px solid #dddddd;">Weight</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>Part 1A</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;">Protocol and Label Space (<code>protocol.md</code> committed before results; 8&ndash;12 labels, shot sweep <code>k</code> in <code>{0, 1, 3, 5, 8}</code>, <code>&ge; 5</code> seeds, 95% bootstrap CI method)</td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;"><strong>4.5 pts</strong></td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;">15%</td>
+                    </tr>
+                    <tr style="background-color: #fafafa;">
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>Part 1B</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;">Prompt Specification and Failure-Mode Controls (prompt template, verbalizers, constrained decoding, parser; controls for majority-label bias, demonstration-position bias with permutation, and label leakage)</td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;"><strong>4.5 pts</strong></td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;">15%</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>Part 2A</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;">Classifier Implementations and Contracts (prototype, kNN over FAISS index, and fixed-demonstration few-shot LLM behind one classifier interface; probability/label validity checks)</td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;"><strong>7.5 pts</strong></td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;">25%</td>
+                    </tr>
+                    <tr style="background-color: #fafafa;">
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>Part 2B</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;">Shot-Sweep Results and Evaluation Separation (macro-F1 mean &plusmn; std and 95% bootstrap CIs across <code>&ge; 5</code> seeds, best-config per-class precision/recall, strict separation of graded held-out evaluation from advisory dev/silver metrics, reproducible from <code>predictions.jsonl</code>)</td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;"><strong>7.5 pts</strong></td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;">25%</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>Part 2C</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;">Reproducibility and Quota Log (pinned CPU DevContainer environment, model identifier and revision hash, quota/usage log, CPU execution verification)</td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;"><strong>4.5 pts</strong></td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;">15%</td>
+                    </tr>
+                    <tr style="background-color: #fafafa;">
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>Part 2D / Part 3</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;">Generative AI Audit and Compliance (<code>GenAI.pdf</code> log or explicit non-use statement; no guardrail/invariant circumvention or false provenance)</td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;"><strong>1.5 pts</strong></td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;">5%</td>
+                    </tr>
+                    <tr style="background-color: #eef2f5; border-top: 2px solid #512888;">
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>TOTAL</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>Total MP 7 Score</strong></td>
+                        <td style="padding: 10px; text-align: center; color: #d64309; border: 1px solid #dddddd;"><strong>30 pts</strong></td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;"><strong>100%</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <div style="margin-bottom: 40px;">
+        <h2 style="border-bottom: 2px solid #b7a57a; padding-bottom: 10px; color: #512888;">2. Detailed Grading Criteria &amp; Anchor Tiers</h2>
+        <div style="background-color: #fcfcfa; border-width: 1px 1px 1px 5px; border-style: solid; border-color: #e0e0e0 #e0e0e0 #e0e0e0 #b7a57a; padding: 18px 20px; border-radius: 4px; margin-bottom: 25px;">
+            <h3 style="margin-top: 0; color: #512888;">Adaptive Scope, AI Kit Compliance &amp; Spirit-of-the-Rule Policy</h3>
+            <ul style="padding-left: 20px; margin-bottom: 0; font-size: 0.93em;">
+                <li style="margin-bottom: 8px;"><strong>Designated Term Project Adaptation:</strong> When a student designates a term project in submitted artifacts, adapt evaluation of domain framing, label space, chunk/example references, and pipeline alignment to that declared project while enforcing fixed track continuity (<code>ASR</code> or <code>VDB</code>; no mid-semester track switching), section rules (<code>CIS 531</code> undergraduates using an approved Tier 1 source and unmodified instructor ontology/chunk schema; <code>CIS 731</code> graduates&mdash;and <code>CIS 731</code> members on mixed teams&mdash;deriving a custom ontology and JSON Schema), and approved sourcing (no Yelp review corpora or SEC filings; corpus items use <code>public_domain</code> or <code>instructor_provided</code> provenance, and live ASR streams use instructor-whitelisted or demo sources).</li>
+                <li style="margin-bottom: 8px;"><strong>Generative AI Kit (v2 or v3) &amp; Non-Kit Work:</strong> Credit compliant use of Generative AI Kit v2 or v3 (including tollbooth prompts and project/chat grounding), as well as non-kit generative AI, interactive querying, or original non-AI work, provided no audit log, prompt, or documented AI product visibly circumvents guardrails, requests something against course invariants that was produced, or states a provenance contrary to course guardrails or invariants.</li>
+                <li style="margin-bottom: 8px;"><strong>Spirit Over Letter &amp; Grader Discretion:</strong> Prioritize the spirit of the rules over minor wording formalities or technicalities, leaving borderline cases to grader discretion. Disregard refused prompts where no prohibited artifact was produced or submitted. Be mindful and flexible when a student takes an original or unexpected approach that satisfies the core intent, but be strict if a student obviously worked around guardrails piecemeal to violate a constraint.</li>
+                <li><strong>Named Constraint Violation Rule &amp; Contact Instruction:</strong> Whenever a guardrail or invariant violation occurs in any graded component, the grader must state the violated constraint <strong>by name, never by number or code</strong> (for example: <em>Evaluation Source Separation</em>, <em>Data Prohibition</em>, <em>Track Immutability</em>, <em>Schema and Ontology Authority</em>, <em>Corpus Provenance and Copyright Protection</em>, <em>Stream Source Whitelist</em>, <em>CPU Baseline and Quota Fallback</em>, or <em>Generative AI Audit and Provenance Compliance</em>), and instruct the student to <strong>contact the grader and the instructor</strong> if there is any concern.</li>
+            </ul>
+        </div>
+        <div style="background-color: #ffffff; border-width: 1px 1px 1px 5px; border-style: solid; border-color: #dddddd #dddddd #dddddd #512888; border-radius: 6px; padding: 20px; margin-bottom: 25px;">
+            <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px dashed #dddddd; padding-bottom: 10px; margin-bottom: 15px;">
+                <h3 style="margin: 0; color: #512888;">Part 1A: Protocol and Label Space</h3>
+                <span style="background-color: #e3f2fd; color: #0d47a1; padding: 4px 12px; border-radius: 12px; font-size: 0.9em;">4.5 Points</span>
+            </div>
+            <table style="width: 100%; border-collapse: collapse; font-size: 0.88em;">
+                <thead>
+                    <tr style="background-color: #f1f1f1;">
+                        <th style="padding: 8px; width: 18%; text-align: left; border: 1px solid #dddddd;">Tier</th>
+                        <th style="padding: 8px; width: 14%; text-align: center; border: 1px solid #dddddd;">Points</th>
+                        <th style="padding: 8px; text-align: left; border: 1px solid #dddddd;">Grading Anchor</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 8px; background-color: #e8f5e9; border: 1px solid #dddddd;"><strong>Full Marks</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;"><strong>3.5&ndash;4.5 pts</strong></td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;"><code>protocol.md</code> is complete and committed prior to generating results, defining an 8&ndash;12 label space (aligned to the student's designated project ontology/track where applicable and respecting section schema rules), shot sweep <code>k</code> in <code>{0, 1, 3, 5, 8}</code>, at least 5 random seeds, and a clear 95% bootstrap confidence interval procedure.</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px; border: 1px solid #dddddd;"><strong>Partial Credit</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;"><strong>1.5&ndash;3.0 pts</strong></td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">Protocol is present or adapted to the project, but has minor omissions (e.g., missing pre-results commit evidence, slight label-count or seed-count discrepancy, or under-specified bootstrap method) while preserving core intent.</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px; background-color: #ffebee; border: 1px solid #dddddd;"><strong>Insufficient</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;"><strong>0&ndash;1.0 pt</strong></td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">Missing protocol, incoherent label/sweep/seed specification, or clear violation of track/schema/provenance rules (named explicitly if present).</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div style="background-color: #ffffff; border-width: 1px 1px 1px 5px; border-style: solid; border-color: #dddddd #dddddd #dddddd #512888; border-radius: 6px; padding: 20px; margin-bottom: 25px;">
+            <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px dashed #dddddd; padding-bottom: 10px; margin-bottom: 15px;">
+                <h3 style="margin: 0; color: #512888;">Part 1B: Prompt Specification and Failure-Mode Controls</h3>
+                <span style="background-color: #e3f2fd; color: #0d47a1; padding: 4px 12px; border-radius: 12px; font-size: 0.9em;">4.5 Points</span>
+            </div>
+            <table style="width: 100%; border-collapse: collapse; font-size: 0.88em;">
+                <thead>
+                    <tr style="background-color: #f1f1f1;">
+                        <th style="padding: 8px; width: 18%; text-align: left; border: 1px solid #dddddd;">Tier</th>
+                        <th style="padding: 8px; width: 14%; text-align: center; border: 1px solid #dddddd;">Points</th>
+                        <th style="padding: 8px; text-align: left; border: 1px solid #dddddd;">Grading Anchor</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 8px; background-color: #e8f5e9; border: 1px solid #dddddd;"><strong>Full Marks</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;"><strong>3.5&ndash;4.5 pts</strong></td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">Specifies prompt template, demonstration format, label verbalizers, constrained decoding or formatting rules, and output parser; provides concrete, workable controls for <strong>majority-label bias</strong>, <strong>demonstration-position bias</strong> (explicitly including <strong>demonstration-order permutation</strong>), and <strong>label leakage</strong>.</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px; border: 1px solid #dddddd;"><strong>Partial Credit</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;"><strong>1.5&ndash;3.0 pts</strong></td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">Prompt specification and bias/leakage controls are present, but one or more controls are generic, incomplete, or omit explicit demonstration-order permutation.</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px; background-color: #ffebee; border: 1px solid #dddddd;"><strong>Insufficient</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;"><strong>0&ndash;1.0 pt</strong></td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">Missing prompt specification or failure to address the required bias and label-leakage controls.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div style="background-color: #ffffff; border-width: 1px 1px 1px 5px; border-style: solid; border-color: #dddddd #dddddd #dddddd #512888; border-radius: 6px; padding: 20px; margin-bottom: 25px;">
+            <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px dashed #dddddd; padding-bottom: 10px; margin-bottom: 15px;">
+                <h3 style="margin: 0; color: #512888;">Part 2A: Classifier Implementations and Contracts</h3>
+                <span style="background-color: #e3f2fd; color: #0d47a1; padding: 4px 12px; border-radius: 12px; font-size: 0.9em;">7.5 Points</span>
+            </div>
+            <table style="width: 100%; border-collapse: collapse; font-size: 0.88em;">
+                <thead>
+                    <tr style="background-color: #f1f1f1;">
+                        <th style="padding: 8px; width: 18%; text-align: left; border: 1px solid #dddddd;">Tier</th>
+                        <th style="padding: 8px; width: 14%; text-align: center; border: 1px solid #dddddd;">Points</th>
+                        <th style="padding: 8px; text-align: left; border: 1px solid #dddddd;">Grading Anchor</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 8px; background-color: #e8f5e9; border: 1px solid #dddddd;"><strong>Full Marks</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;"><strong>5.5&ndash;7.5 pts</strong></td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">Implements all three classifiers&mdash;(i) embedding-prototype, (ii) kNN over the vector/FAISS index, and (iii) fixed-demonstration few-shot LLM&mdash;behind a single unified classifier interface, with enforced output validity checks: predicted probabilities are non-negative, row sums equal <code>1.0</code> within <code>1e-6</code>, and predicted labels belong strictly to the declared label space (for the grader to check by hand or automatically).</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px; border: 1px solid #dddddd;"><strong>Partial Credit</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;"><strong>2.5&ndash;5.0 pts</strong></td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">All three classifiers or a unified interface are partially implemented, or probability/label bounds are partially checked with minor defects.</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px; background-color: #ffebee; border: 1px solid #dddddd;"><strong>Insufficient</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;"><strong>0&ndash;2.0 pts</strong></td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">Missing core classifiers, broken interface, or unverified/invalid probability distributions and out-of-space labels.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div style="background-color: #ffffff; border-width: 1px 1px 1px 5px; border-style: solid; border-color: #dddddd #dddddd #dddddd #512888; border-radius: 6px; padding: 20px; margin-bottom: 25px;">
+            <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px dashed #dddddd; padding-bottom: 10px; margin-bottom: 15px;">
+                <h3 style="margin: 0; color: #512888;">Part 2B: Shot-Sweep Results and Evaluation Separation</h3>
+                <span style="background-color: #e3f2fd; color: #0d47a1; padding: 4px 12px; border-radius: 12px; font-size: 0.9em;">7.5 Points</span>
+            </div>
+            <table style="width: 100%; border-collapse: collapse; font-size: 0.88em;">
+                <thead>
+                    <tr style="background-color: #f1f1f1;">
+                        <th style="padding: 8px; width: 18%; text-align: left; border: 1px solid #dddddd;">Tier</th>
+                        <th style="padding: 8px; width: 14%; text-align: center; border: 1px solid #dddddd;">Points</th>
+                        <th style="padding: 8px; text-align: left; border: 1px solid #dddddd;">Grading Anchor</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 8px; background-color: #e8f5e9; border: 1px solid #dddddd;"><strong>Full Marks</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;"><strong>5.5&ndash;7.5 pts</strong></td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">Reports macro-F1 (mean &plusmn; std across <code>&ge; 5</code> seeds and 95% bootstrap CIs) per classifier and shot count plus per-class precision and recall at the best configuration; strictly separates graded evaluation metrics on the instructor-provided held-out evaluation set from advisory dev-split or silver-pool metrics (<code>grading_eligible=False</code>), with numbers reproducible from <code>predictions.jsonl</code> (for the grader to check by hand or automatically).</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px; border: 1px solid #dddddd;"><strong>Partial Credit</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;"><strong>2.5&ndash;5.0 pts</strong></td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">Shot-sweep metrics and bootstrap CIs are reported and reproducible, but have minor statistical/formatting omissions or conflate dev/advisory numbers with graded metrics.</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px; background-color: #ffebee; border: 1px solid #dddddd;"><strong>Insufficient</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;"><strong>0&ndash;2.0 pts</strong></td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">Missing shot-sweep results, irreproducible outputs from <code>predictions.jsonl</code>, or violation of evaluation source separation.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div style="background-color: #ffffff; border-width: 1px 1px 1px 5px; border-style: solid; border-color: #dddddd #dddddd #dddddd #512888; border-radius: 6px; padding: 20px; margin-bottom: 25px;">
+            <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px dashed #dddddd; padding-bottom: 10px; margin-bottom: 15px;">
+                <h3 style="margin: 0; color: #512888;">Part 2C: Reproducibility and Quota Log</h3>
+                <span style="background-color: #e3f2fd; color: #0d47a1; padding: 4px 12px; border-radius: 12px; font-size: 0.9em;">4.5 Points</span>
+            </div>
+            <table style="width: 100%; border-collapse: collapse; font-size: 0.88em;">
+                <thead>
+                    <tr style="background-color: #f1f1f1;">
+                        <th style="padding: 8px; width: 18%; text-align: left; border: 1px solid #dddddd;">Tier</th>
+                        <th style="padding: 8px; width: 14%; text-align: center; border: 1px solid #dddddd;">Points</th>
+                        <th style="padding: 8px; text-align: left; border: 1px solid #dddddd;">Grading Anchor</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 8px; background-color: #e8f5e9; border: 1px solid #dddddd;"><strong>Full Marks</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;"><strong>3.5&ndash;4.5 pts</strong></td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">Documents the pinned environment matching the course manifest and digest requirements, records the exact model identifier and revision hash, logs API/compute usage against quota with CPU/fallback readiness, and demonstrates execution on the CPU DevContainer baseline without requiring a GPU (for the grader to check by hand or automatically).</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px; border: 1px solid #dddddd;"><strong>Partial Credit</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;"><strong>1.5&ndash;3.0 pts</strong></td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">Environment and model/quota details are mostly documented, but minor metadata (such as revision hash, quota figures, or CPU run proof) is incomplete.</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px; background-color: #ffebee; border: 1px solid #dddddd;"><strong>Insufficient</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;"><strong>0&ndash;1.0 pt</strong></td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">Missing reproducibility metadata or quota log, unpinned runtime, or failure to support CPU-baseline execution.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div style="background-color: #ffffff; border-width: 1px 1px 1px 5px; border-style: solid; border-color: #dddddd #dddddd #dddddd #512888; border-radius: 6px; padding: 20px;">
+            <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px dashed #dddddd; padding-bottom: 10px; margin-bottom: 15px;">
+                <h3 style="margin: 0; color: #512888;">Part 2D / Part 3: Generative AI Audit and Compliance</h3>
+                <span style="background-color: #e3f2fd; color: #0d47a1; padding: 4px 12px; border-radius: 12px; font-size: 0.9em;">1.5 Points</span>
+            </div>
+            <table style="width: 100%; border-collapse: collapse; font-size: 0.88em;">
+                <thead>
+                    <tr style="background-color: #f1f1f1;">
+                        <th style="padding: 8px; width: 18%; text-align: left; border: 1px solid #dddddd;">Tier</th>
+                        <th style="padding: 8px; width: 14%; text-align: center; border: 1px solid #dddddd;">Points</th>
+                        <th style="padding: 8px; text-align: left; border: 1px solid #dddddd;">Grading Anchor</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 8px; background-color: #e8f5e9; border: 1px solid #dddddd;"><strong>Full Marks</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;"><strong>1.5 pts</strong></td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">Includes a compliant <code>GenAI.pdf</code> interaction log (covering kit/tollbooth or interactive AI usage) or an explicit <code>"No GenAI Used"</code> statement, with no audit log, prompt, or documented AI product circumventing guardrails or stating a provenance contrary to course rules.</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px; background-color: #ffebee; border: 1px solid #dddddd;"><strong>Partial / Zero Credit</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;"><strong>0&ndash;0.75 pts</strong></td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">Missing audit log/attestation, or a violation of generative AI audit/provenance or guardrail rules (named explicitly in feedback).</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <div style="margin-bottom: 40px;">
+        <h2 style="border-bottom: 2px solid #b7a57a; padding-bottom: 10px; color: #512888;">3. Hard Invariant Gates &amp; Deductions</h2>
+        <div style="overflow-x: auto;">
+            <table style="width: 100%; border-collapse: collapse; font-size: 0.9em;">
+                <thead>
+                    <tr style="background-color: #f1f1f1; border-bottom: 2px solid #dddddd;">
+                        <th style="padding: 10px; text-align: left; width: 14%; border: 1px solid #dddddd;">Gate ID</th>
+                        <th style="padding: 10px; text-align: left; width: 26%; border: 1px solid #dddddd;">Invariant / Policy Rule</th>
+                        <th style="padding: 10px; text-align: left; width: 60%; border: 1px solid #dddddd;">Scoring Consequence if Violated</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>GATE-1</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>Data Provenance &amp; Track/Schema Authority</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;">Using prohibited Yelp review or SEC-filing sources, missing <code>public_domain</code>/<code>instructor_provided</code> provenance or approved ASR stream whitelist, mid-semester track switching, or violating CIS 531/731 schema authority reduces relevant credit; grader states the violated constraint <strong>by name, not number or code</strong>, and instructs the student to <strong>contact the grader and instructor</strong>.</td>
+                    </tr>
+                    <tr style="background-color: #fafafa;">
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>GATE-2</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>Evaluation Source Separation &amp; Output Validity</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;">Conflating dev-split or silver-pool metrics with graded held-out evaluation metrics, failing probability non-negativity / unit sum within <code>1e-6</code> / label-space checks, or failing reproducibility from <code>predictions.jsonl</code> reduces Part 2A/2B credit (for the grader to check by hand or automatically).</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>GATE-3</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>CPU Baseline, Pinning &amp; Quota Fallback</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;">Missing pinned environment/digest metadata, model ID/revision hash, quota/fallback details, or CPU DevContainer execution reduces Part 2C credit (for the grader to check by hand or automatically).</td>
+                    </tr>
+                    <tr style="background-color: #fafafa;">
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>GATE-4</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>Guardrail &amp; Provenance Integrity (Spirit Over Letter)</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;">Refused prompts are disregarded if no prohibited artifact was produced; minor wording formalities are treated leniently; piecemeal workarounds to violate a constraint or false AI provenance claims are treated strictly, with the violated constraint stated <strong>by name</strong> and an instruction to <strong>contact the grader and instructor</strong>.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <div style="margin-bottom: 40px;">
+        <h2 style="border-bottom: 2px solid #b7a57a; padding-bottom: 10px; color: #512888;">4. Canvas Comment Feedback Table Template</h2>
+        <p style="font-size: 0.94em;">Copy and populate the table below when entering grader feedback for MP 7:</p>
+        <div style="overflow-x: auto;">
+            <table style="width: 100%; border-collapse: collapse; font-family: 'Aptos', sans-serif; font-size: 14px;">
+                <thead>
+                    <tr style="background-color: #4b2e83; color: white;">
+                        <th style="padding: 10px; text-align: left; border: 1px solid #dddddd;">Evaluation Category</th>
+                        <th style="padding: 10px; text-align: center; border: 1px solid #dddddd;">Max Pts</th>
+                        <th style="padding: 10px; text-align: center; border: 1px solid #dddddd;">Awarded</th>
+                        <th style="padding: 10px; text-align: left; border: 1px solid #dddddd;">Specific Evaluative Feedback &amp; Notes</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 8px; border: 1px solid #dddddd;"><strong>Part 1A: Protocol and Label Space</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">4.5</td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">[SCORE]</td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">[Feedback on protocol.md timing/completeness, project adaptation, 8&ndash;12 labels, k sweep, seeds, and 95% bootstrap CI]</td>
+                    </tr>
+                    <tr style="background-color: #f9f9f9;">
+                        <td style="padding: 8px; border: 1px solid #dddddd;"><strong>Part 1B: Prompt Specification &amp; Failure-Mode Controls</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">4.5</td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">[SCORE]</td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">[Feedback on prompt template, verbalizers, parser/decoding, majority-label bias, position bias with permutation, and label leakage]</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px; border: 1px solid #dddddd;"><strong>Part 2A: Classifier Implementations &amp; Contracts</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">7.5</td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">[SCORE]</td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">[Feedback on prototype, FAISS kNN, and few-shot LLM under one interface; probability bounds, row sums, and label validity]</td>
+                    </tr>
+                    <tr style="background-color: #f9f9f9;">
+                        <td style="padding: 8px; border: 1px solid #dddddd;"><strong>Part 2B: Shot-Sweep Results &amp; Evaluation Separation</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">7.5</td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">[SCORE]</td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">[Feedback on macro-F1 mean/std/CIs, per-class P/R, held-out vs. advisory dev/silver separation, and predictions.jsonl reproducibility]</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px; border: 1px solid #dddddd;"><strong>Part 2C: Reproducibility &amp; Quota Log</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">4.5</td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">[SCORE]</td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">[Feedback on pinned CPU DevContainer, model ID and revision hash, quota/fallback log, and CPU execution]</td>
+                    </tr>
+                    <tr style="background-color: #f9f9f9;">
+                        <td style="padding: 8px; border: 1px solid #dddddd;"><strong>Part 2D / Part 3: Generative AI Audit &amp; Compliance</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">1.5</td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">[SCORE]</td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">[Feedback on GenAI.pdf or non-use attestation; if any constraint was violated, state the constraint by name&mdash;not number/code&mdash;and instruct the student to contact the grader and instructor]</td>
+                    </tr>
+                    <tr style="background-color: #4b2e83; color: white;">
+                        <td style="padding: 10px; border: 1px solid #dddddd;">TOTAL SCORE</td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;">30</td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;">[TOTAL]/30</td>
+                        <td>Final Assessment &amp; Readiness for PS 8 / MP 9</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <div style="background-color: #eef2f5; padding: 20px 30px; border-top: 2px solid #b7a57a; text-align: center; font-size: 14px; line-height: 1.8; border-radius: 6px; margin-bottom: 25px;"><strong style="color: #512888; display: block; margin-bottom: 5px;">CIS 531 / 731 Term Project &amp; AI Kit Ecosystem</strong> <a style="color: #512888; text-decoration: none;" href="https://k-state.instructure.com/courses/201513/pages/term-project-guidelines" data-api-endpoint="https://k-state.instructure.com/api/v1/courses/201513/pages/term-project-guidelines" data-api-returntype="Page">Guidelines</a> &nbsp;|&nbsp; <a style="color: #512888; text-decoration: none;" href="https://k-state.instructure.com/courses/201513/pages/term-project-taxonomy" data-api-endpoint="https://k-state.instructure.com/api/v1/courses/201513/pages/term-project-taxonomy" data-api-returntype="Page">3x5x5 Taxonomy</a> &nbsp;|&nbsp; <a style="color: #512888; text-decoration: none;" href="https://k-state.instructure.com/courses/201513/pages/term-project-data-sourcing-guide" data-api-endpoint="https://k-state.instructure.com/api/v1/courses/201513/pages/term-project-data-sourcing-guide" data-api-returntype="Page">Data Sourcing Guide</a> &nbsp;|&nbsp; <a style="color: #512888; text-decoration: none;" href="https://k-state.instructure.com/courses/201513/pages/generative-ai-kit" data-api-endpoint="https://k-state.instructure.com/api/v1/courses/201513/pages/generative-ai-kit" data-api-returntype="Page">GenAI Kit</a></div>
+    <div style="margin-top: 20px;"><a style="display: block; width: auto; background-color: #f8f9fa; color: #444444; padding: 15px; text-align: center; text-decoration: none; border-radius: 8px; margin-bottom: 15px; font-size: 1.1em; border: 1px solid #cccccc;" href="https://k-state.instructure.com/courses/201513"> 🏠 Return to Course Home </a>
+        <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;"><a style="flex: 1 1 0%; max-width: 250px; background-color: #f0f0f0; color: #444444; border-radius: 8px; display: flex; align-items: center; justify-content: center; text-decoration: none; font-size: 1.05em; padding: 10px; border: 1px solid #dddddd;" title="Up to Module" href="https://k-state.instructure.com/courses/201513/modules" data-api-endpoint="https://k-state.instructure.com/api/v1/courses/201513/modules" data-api-returntype="[Module]"> <span style="font-size: 1.2em; margin-right: 8px;">⬆️</span> Course Modules </a> <a style="flex: 1 1 0%; max-width: 250px; background-color: #f0f0f0; color: #444444; border-radius: 8px; display: flex; align-items: center; justify-content: center; text-decoration: none; font-size: 1.05em; padding: 10px; border: 1px solid #dddddd;" title="Term Project Guidelines" href="https://k-state.instructure.com/courses/201513/pages/term-project-guidelines" data-api-endpoint="https://k-state.instructure.com/api/v1/courses/201513/pages/term-project-guidelines" data-api-returntype="Page"> <span style="font-size: 1.2em; margin-right: 8px;">⏫</span> Project Hub </a></div>
+    </div>
+</div>
