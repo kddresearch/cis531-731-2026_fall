@@ -1,0 +1,232 @@
+<div style="font-family: Aptos, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; max-width: 900px; margin: 0px auto; line-height: 1.6; color: #2d3b45;">
+    <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #eeeeee; padding-bottom: 10px; margin-bottom: 30px; font-size: 0.9em; color: #666666;">
+        <div><a style="text-decoration: none; color: #666666;" href="https://k-state.instructure.com/courses/201513">Home</a> &raquo; <a style="text-decoration: none; color: #666666;" href="https://k-state.instructure.com/courses/201513/modules" data-api-endpoint="https://k-state.instructure.com/api/v1/courses/201513/modules" data-api-returntype="[Module]">Machine Problems</a> &raquo; <span style="color: #512888;">MP 3 Grading Rubric</span></div>
+        <div><a style="text-decoration: none; color: #d64309;" href="https://github.com/kddresearch/cis531-731-2026_fall" target="_blank" rel="noopener">📝 Course Repository</a></div>
+    </div>
+    <div style="background-color: #fff8e1; border-width: 1px 1px 1px 5px; border-style: solid; border-color: #ffe0b2 #ffe0b2 #ffe0b2 #ff9800; padding: 15px; margin-bottom: 30px; border-radius: 4px;">
+        <h4 style="margin-top: 0; color: #e65100;"><strong>🎯 Real-Time ASR &amp; Vector Database Ingestion Gate</strong></h4>
+        <p style="margin-bottom: 0; font-size: 0.95em;"><strong>Assignment:</strong> MP 3: Real-Time ASR &amp; Vector Database Ingestion &mdash; <strong>Course:</strong> CIS 531/731 (Fall 2026) | <strong>Instructor:</strong> William H. Hsu.<br /><strong>Lineage &amp; Scope:</strong> Covers PySpark Lab 2 regex hyphenation handling and TF-IDF vectorization, Whisper ASR transcription + FAISS vector indexing &amp; retrieval (<code>"doomed youth"</code>), CIS 731 disk I/O serialization (<code>faiss.write_index</code> / load), and GenAI audit compliance feeding Module 4 / MP 5.</p>
+    </div>
+    <div style="background: linear-gradient(135deg, #512888 0%, #3a2366 100%); padding: 30px; border-radius: 8px; color: white; margin-bottom: 30px; border-bottom: 5px solid #b7a57a;"><span style="font-size: 0.85em; background: rgba(255,255,255,0.2); padding: 4px 10px; border-radius: 4px;">Machine Problem 3 &middot; Grading Rubric</span>
+        <h1 style="margin: 15px 0 5px 0; font-size: 2.2em;">MP 3: Real-Time ASR &amp; Vector Database Ingestion Grading Rubric</h1>
+        <p style="margin: 0; font-size: 1.1em; color: #e6e2ef;">30-Point Normalized Scale Across PySpark Scrub &amp; Regex (13 pts), ASR &amp; FAISS VDB + CIS 731 Disk I/O (14 pts), and GenAI Verification (3 pts)</p>
+    </div>
+    <div style="display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 40px; background-color: #f8f9fa; border-radius: 8px; padding: 20px; border: 1px solid #e0e0e0;">
+        <div style="flex: 1 1 0%; min-width: 150px;"><strong>💯 Total Value:</strong> <br />30 Points</div>
+        <div style="flex: 1 1 0%; min-width: 150px;"><strong>📅 Due Date:</strong> <br />Per Course Schedule</div>
+        <div style="flex: 1 1 0%; min-width: 150px;"><strong>📝 Submission:</strong> <br />Lab 2, Lab 3a/3b Notebooks &amp; <code>GenAI.pdf</code></div>
+        <div style="flex: 1 1 0%; min-width: 150px;"><strong>👥 Mode / Track:</strong> <br />CIS 531 &amp; CIS 731 (Graduate Disk I/O)</div>
+    </div>
+    <div style="margin-bottom: 40px;">
+        <h2 style="border-bottom: 2px solid #b7a57a; padding-bottom: 10px; color: #512888;">1. Scoring Breakdown (30 Points)</h2>
+        <div style="overflow-x: auto;">
+            <table style="width: 100%; border-collapse: collapse; font-size: 0.92em;">
+                <thead>
+                    <tr style="background-color: #512888; color: white;">
+                        <th style="padding: 10px; text-align: left; border: 1px solid #dddddd;">Section / Part</th>
+                        <th style="padding: 10px; text-align: left; border: 1px solid #dddddd;">Evaluation Category &amp; Core Deliverables</th>
+                        <th style="padding: 10px; text-align: center; border: 1px solid #dddddd;">Max Pts</th>
+                        <th style="padding: 10px; text-align: center; border: 1px solid #dddddd;">Weight</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>Part 1</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;">PySpark Scrub Pipeline &amp; Regex Modification (<code>lab02.ipynb</code> hyphenation &amp; TF-IDF vectors)</td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;"><strong>13 pts</strong></td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;">43.3%</td>
+                    </tr>
+                    <tr style="background-color: #fafafa;">
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>Part 2</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;">ASR Transcription, VDB Integration &amp; CIS 731 Extension (<code>lab03a.ipynb</code> Whisper, <code>lab03b.ipynb</code> FAISS, query &amp; disk I/O)</td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;"><strong>14 pts</strong></td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;">46.7%</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>Part 3</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;">Generative AI Verification (<code>GenAI.pdf</code> log or explicit <code>"No GenAI Used"</code> statement)</td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;"><strong>3 pts</strong></td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;">10%</td>
+                    </tr>
+                    <tr style="background-color: #eef2f5; border-top: 2px solid #512888;">
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>TOTAL</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>Total MP 3 Score</strong></td>
+                        <td style="padding: 10px; text-align: center; color: #d64309; border: 1px solid #dddddd;"><strong>30 pts</strong></td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;"><strong>100%</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <div style="margin-bottom: 40px;">
+        <h2 style="border-bottom: 2px solid #b7a57a; padding-bottom: 10px; color: #512888;">2. Detailed Grading Criteria &amp; Anchor Tiers</h2>
+        <div style="background-color: #ffffff; border-width: 1px 1px 1px 5px; border-style: solid; border-color: #dddddd #dddddd #dddddd #512888; border-radius: 6px; padding: 20px; margin-bottom: 25px;">
+            <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px dashed #dddddd; padding-bottom: 10px; margin-bottom: 15px;">
+                <h3 style="margin: 0; color: #512888;">Part 1: PySpark Scrub Pipeline &amp; Regex Modification &mdash; Regex Hyphenation Handling &amp; TF-IDF Vectorization</h3>
+                <span style="background-color: #e3f2fd; color: #0d47a1; padding: 4px 12px; border-radius: 12px; font-size: 0.9em;">13 Points (43.3%)</span>
+            </div>
+            <table style="width: 100%; border-collapse: collapse; font-size: 0.88em;">
+                <thead>
+                    <tr style="background-color: #f1f1f1;">
+                        <th style="padding: 8px; width: 18%; text-align: left; border: 1px solid #dddddd;">Tier</th>
+                        <th style="padding: 8px; width: 14%; text-align: center; border: 1px solid #dddddd;">Points</th>
+                        <th style="padding: 8px; text-align: left; border: 1px solid #dddddd;">Grading Anchor</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 8px; background-color: #e8f5e9; border: 1px solid #dddddd;"><strong>Full Marks</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;"><strong>13 pts</strong></td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">Successfully executed the complete Lab 2 notebook (<code>lab02.ipynb</code>) inside the SparkSession, with the <code>regexp_replace</code> function properly modified to retain hyphenated compound words (e.g., <code>large-scale</code>) as single tokens, culminating in valid TF-IDF sparse vector representations.</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px; border: 1px solid #dddddd;"><strong>Partial Credit</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;"><strong>7&ndash;12 pts</strong></td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">Pipeline executes successfully, but the regex adjustment is incomplete (leading to stripped or split hyphens) or tokenization outputs show minor formatting flaws.</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px; background-color: #ffebee; border: 1px solid #dddddd;"><strong>Insufficient</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;"><strong>0&ndash;6 pts</strong></td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">Missing or unexecuted Lab 2 code, broken Spark environment initialization, or absence of regex modification.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div style="background-color: #ffffff; border-width: 1px 1px 1px 5px; border-style: solid; border-color: #dddddd #dddddd #dddddd #512888; border-radius: 6px; padding: 20px; margin-bottom: 25px;">
+            <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px dashed #dddddd; padding-bottom: 10px; margin-bottom: 15px;">
+                <h3 style="margin: 0; color: #512888;">Part 2: ASR Transcription, VDB Integration &amp; CIS 731 Extension &mdash; End-to-End ASR, Ingestion &amp; Semantic Retrieval</h3>
+                <span style="background-color: #e3f2fd; color: #0d47a1; padding: 4px 12px; border-radius: 12px; font-size: 0.9em;">14 Points (46.7%)</span>
+            </div>
+            <table style="width: 100%; border-collapse: collapse; font-size: 0.88em;">
+                <thead>
+                    <tr style="background-color: #f1f1f1;">
+                        <th style="padding: 8px; width: 18%; text-align: left; border: 1px solid #dddddd;">Tier</th>
+                        <th style="padding: 8px; width: 14%; text-align: center; border: 1px solid #dddddd;">Points</th>
+                        <th style="padding: 8px; text-align: left; border: 1px solid #dddddd;">Grading Anchor</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 8px; background-color: #e8f5e9; border: 1px solid #dddddd;"><strong>Full Marks</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;"><strong>14 pts</strong></td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">Successfully completed Lab 3a (<code>lab03a.ipynb</code>) using Whisper to transcribe the LibriVox audio track, successfully ingested the transcript into the vector space in Lab 3b (<code>lab03b.ipynb</code>), indexed vectors via FAISS, and verified semantic retrieval using the <code>"doomed youth"</code> query. <em>Note for CIS 731 Graduate Students:</em> Correctly implemented disk I/O serialization (<code>faiss.write_index</code>) and loading routines for the FAISS index.</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px; border: 1px solid #dddddd;"><strong>Partial Credit</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;"><strong>7&ndash;13 pts</strong></td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">Transcribed and queried successfully, but missing the CIS 731 disk persistence extension or displaying minor integration disconnects between Whisper output text and the FAISS ingestion block.</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px; background-color: #ffebee; border: 1px solid #dddddd;"><strong>Insufficient</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;"><strong>0&ndash;6 pts</strong></td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">Incomplete notebook execution, failure to run local Whisper transcription, or non-functional FAISS indexing code.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div style="background-color: #ffffff; border-width: 1px 1px 1px 5px; border-style: solid; border-color: #dddddd #dddddd #dddddd #512888; border-radius: 6px; padding: 20px;">
+            <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px dashed #dddddd; padding-bottom: 10px; margin-bottom: 15px;">
+                <h3 style="margin: 0; color: #512888;">Part 3: Generative AI Verification &mdash; GenAI Audit &amp; Compliance</h3>
+                <span style="background-color: #e3f2fd; color: #0d47a1; padding: 4px 12px; border-radius: 12px; font-size: 0.9em;">3 Points (10%)</span>
+            </div>
+            <table style="width: 100%; border-collapse: collapse; font-size: 0.88em;">
+                <thead>
+                    <tr style="background-color: #f1f1f1;">
+                        <th style="padding: 8px; width: 18%; text-align: left; border: 1px solid #dddddd;">Tier</th>
+                        <th style="padding: 8px; width: 14%; text-align: center; border: 1px solid #dddddd;">Points</th>
+                        <th style="padding: 8px; text-align: left; border: 1px solid #dddddd;">Grading Anchor</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 8px; background-color: #e8f5e9; border: 1px solid #dddddd;"><strong>Full Marks</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;"><strong>3 pts</strong></td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">Includes valid <code>GenAI.pdf</code> interaction log or an explicit, compliant <code>"No GenAI Used"</code> statement.</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px; background-color: #ffebee; border: 1px solid #dddddd;"><strong>Insufficient / Missing</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;"><strong>0&ndash;1.5 pts</strong></td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">Missing audit log or unverified AI usage without proper attribution.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <div style="margin-bottom: 40px;">
+        <h2 style="border-bottom: 2px solid #b7a57a; padding-bottom: 10px; color: #512888;">3. Hard Invariant Gates &amp; Deductions</h2>
+        <div style="overflow-x: auto;">
+            <table style="width: 100%; border-collapse: collapse; font-size: 0.9em;">
+                <thead>
+                    <tr style="background-color: #f1f1f1; border-bottom: 2px solid #dddddd;">
+                        <th style="padding: 10px; text-align: left; width: 14%; border: 1px solid #dddddd;">Gate ID</th>
+                        <th style="padding: 10px; text-align: left; width: 26%; border: 1px solid #dddddd;">Invariant / Policy Rule</th>
+                        <th style="padding: 10px; text-align: left; width: 60%; border: 1px solid #dddddd;">Scoring Consequence if Violated</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>GATE-1</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>Hyphen-Preserving Regex &amp; TF-IDF</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;">Incomplete <code>regexp_replace</code> modification (stripped/split hyphens) or minor tokenization flaws place Part 1 in <strong>7&ndash;12 pts</strong>; missing/unexecuted Lab 2 or broken Spark init drops Part 1 to <strong>0&ndash;6 pts</strong>.</td>
+                    </tr>
+                    <tr style="background-color: #fafafa;">
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>GATE-2</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>Whisper ASR, FAISS Retrieval &amp; CIS 731 Disk I/O</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;">Missing CIS 731 <code>faiss.write_index</code> / load persistence or Whisper-to-FAISS disconnects place Part 2 in <strong>7&ndash;13 pts</strong>; failed local Whisper or non-functional FAISS indexing drops Part 2 to <strong>0&ndash;6 pts</strong>.</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>GATE-3</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>GenAI Audit Attestation</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;">Missing <code>GenAI.pdf</code> / <code>"No GenAI Used"</code> statement or unattributed AI usage caps Part 3 at <strong>0&ndash;1.5 pts</strong>.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <div style="margin-bottom: 40px;">
+        <h2 style="border-bottom: 2px solid #b7a57a; padding-bottom: 10px; color: #512888;">4. Canvas Comment Feedback Table Template</h2>
+        <p style="font-size: 0.94em;">Copy and populate the table below when entering grader feedback for MP 3:</p>
+        <div style="overflow-x: auto;">
+            <table style="width: 100%; border-collapse: collapse; font-family: 'Aptos', sans-serif; font-size: 14px;">
+                <thead>
+                    <tr style="background-color: #4b2e83; color: white;">
+                        <th style="padding: 10px; text-align: left; border: 1px solid #dddddd;">Evaluation Category</th>
+                        <th style="padding: 10px; text-align: center; border: 1px solid #dddddd;">Max Pts</th>
+                        <th style="padding: 10px; text-align: center; border: 1px solid #dddddd;">Awarded</th>
+                        <th style="padding: 10px; text-align: left; border: 1px solid #dddddd;">Specific Evaluative Feedback &amp; Notes</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 8px; border: 1px solid #dddddd;"><strong>Part 1: PySpark Scrub Pipeline &amp; Regex Hyphenation</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">13</td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">[SCORE]</td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">[Insert feedback on Lab 2 execution, modified regex parsing for hyphenated units, and TF-IDF vectors]</td>
+                    </tr>
+                    <tr style="background-color: #f9f9f9;">
+                        <td style="padding: 8px; border: 1px solid #dddddd;"><strong>Part 2: ASR Whisper Transcription, FAISS &amp; CIS 731 Disk I/O</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">14</td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">[SCORE]</td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">[Insert feedback on Lab 3a audio extraction, Whisper text mapping, Lab 3b FAISS ingestion, semantic query verification, and graduate disk persistence extension]</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px; border: 1px solid #dddddd;"><strong>Part 3: Generative AI Audit Log (GenAI.pdf / Attestation)</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">3</td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">[SCORE]</td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">[Insert feedback on audit log compliance]</td>
+                    </tr>
+                    <tr style="background-color: #4b2e83; color: white;">
+                        <td style="padding: 10px; border: 1px solid #dddddd;">TOTAL SCORE</td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;">30</td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;">[TOTAL]/30</td>
+                        <td>Final Grade Assessment &amp; Readiness for Module 4 / MP 5 (Structured Streaming)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <div style="background-color: #eef2f5; padding: 20px 30px; border-top: 2px solid #b7a57a; text-align: center; font-size: 14px; line-height: 1.8; border-radius: 6px; margin-bottom: 25px;"><strong style="color: #512888; display: block; margin-bottom: 5px;">CIS 531 / 731 ASR &amp; Vector Retrieval Ecosystem</strong> <a style="color: #512888; text-decoration: none;" href="https://k-state.instructure.com/courses/201513/modules" data-api-endpoint="https://k-state.instructure.com/api/v1/courses/201513/modules" data-api-returntype="[Module]">Course Modules</a> &nbsp;|&nbsp; <a style="color: #512888; text-decoration: none;" href="https://k-state.instructure.com/courses/201513/pages/generative-ai-kit" data-api-endpoint="https://k-state.instructure.com/api/v1/courses/201513/pages/generative-ai-kit" data-api-returntype="Page">GenAI Kit</a></div>
+    <div style="margin-top: 20px;"><a style="display: block; width: auto; background-color: #f8f9fa; color: #444444; padding: 15px; text-align: center; text-decoration: none; border-radius: 8px; margin-bottom: 15px; font-size: 1.1em; border: 1px solid #cccccc;" href="https://k-state.instructure.com/courses/201513"> 🏠 Return to Course Home </a>
+        <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;"><a style="flex: 1 1 0%; max-width: 250px; background-color: #f0f0f0; color: #444444; border-radius: 8px; display: flex; align-items: center; justify-content: center; text-decoration: none; font-size: 1.05em; padding: 10px; border: 1px solid #dddddd;" title="Up to Module" href="https://k-state.instructure.com/courses/201513/modules" data-api-endpoint="https://k-state.instructure.com/api/v1/courses/201513/modules" data-api-returntype="[Module]"> <span style="font-size: 1.2em; margin-right: 8px;">⬆️</span> Course Modules </a> <a style="flex: 1 1 0%; max-width: 250px; background-color: #f0f0f0; color: #444444; border-radius: 8px; display: flex; align-items: center; justify-content: center; text-decoration: none; font-size: 1.05em; padding: 10px; border: 1px solid #dddddd;" title="Term Project Guidelines" href="https://k-state.instructure.com/courses/201513/pages/term-project-guidelines" data-api-endpoint="https://k-state.instructure.com/api/v1/courses/201513/pages/term-project-guidelines" data-api-returntype="Page"> <span style="font-size: 1.2em; margin-right: 8px;">⏫</span> Project Hub </a></div>
+    </div>
+</div>
