@@ -1,0 +1,190 @@
+<div style="font-family: Aptos, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; max-width: 900px; margin: 0px auto; line-height: 1.6; color: #2d3b45;">
+    <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #eeeeee; padding-bottom: 10px; margin-bottom: 30px; font-size: 0.9em; color: #666666;">
+        <div><a style="text-decoration: none; color: #666666;" href="https://k-state.instructure.com/courses/201513">Home</a> &raquo; <a style="text-decoration: none; color: #666666;" href="https://k-state.instructure.com/courses/201513/modules" data-api-endpoint="https://k-state.instructure.com/api/v1/courses/201513/modules" data-api-returntype="[Module]">Assignments</a> &raquo; <span style="color: #512888;">PS 6 Grading Rubric</span></div>
+        <div><a style="text-decoration: none; color: #d64309;" href="https://github.com/kddresearch/cis531-731-2026_fall" target="_blank" rel="noopener">📝 Course Repository</a></div>
+    </div>
+    <div style="background-color: #fff8e1; border-width: 1px 1px 1px 5px; border-style: solid; border-color: #ffe0b2 #ffe0b2 #ffe0b2 #ff9800; padding: 15px; margin-bottom: 30px; border-radius: 4px;">
+        <h4 style="margin-top: 0; color: #e65100;"><strong>🎯 Assignment Scope &amp; Track Lineage</strong></h4>
+        <p style="margin-bottom: 0; font-size: 0.95em;"><strong>Assignment:</strong> PS 6: Semantic Search, Chunking, &amp; VDB Schema &mdash; <strong>Course:</strong> CIS 531/731 (Fall 2026) | <strong>Instructor:</strong> William H. Hsu.<br /><strong>Lineage &amp; Track Split:</strong> Covers chunking storage/overlap models, vector index &amp; similarity analysis, retrieval evaluation, JSON Schema (Draft 2020-12) provenance, <code>admit_document</code> / <code>vdb_upsert</code> contracts, track-specific ontology deliverables (CIS 531 mapping vs. CIS 731 custom ontology), and GenAI verification feeding <strong>MP 7</strong> and <strong>PS 8</strong>.</p>
+    </div>
+    <div style="background: linear-gradient(135deg, #512888 0%, #3a2366 100%); padding: 30px; border-radius: 8px; color: white; margin-bottom: 30px; border-bottom: 5px solid #b7a57a;"><span style="font-size: 0.85em; background: rgba(255,255,255,0.2); padding: 4px 10px; border-radius: 4px;">Semantic Search, Chunking &amp; VDB Schema &middot; Grading Rubric</span>
+        <h1 style="margin: 15px 0 5px 0; font-size: 2.2em;">PS 6: Semantic Search, Chunking, &amp; VDB Schema Grading Rubric</h1>
+        <p style="margin: 0; font-size: 1.1em; color: #e6e2ef;">30-Point Scale Across Chunking/Index/Evaluation (15 pts), Schema &amp; Contracts (13.5 pts), and GenAI Verification (1.5 pts)</p>
+    </div>
+    <div style="display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 40px; background-color: #f8f9fa; border-radius: 8px; padding: 20px; border: 1px solid #e0e0e0;">
+        <div style="flex: 1 1 0%; min-width: 150px;"><strong>💯 Total Value:</strong> <br />30 Points</div>
+        <div style="flex: 1 1 0%; min-width: 150px;"><strong>📐 Part 1 Weight:</strong> <br />15.0 Pts (50%) &mdash; Search &amp; Eval</div>
+        <div style="flex: 1 1 0%; min-width: 150px;"><strong>🧩 Part 2 Weight:</strong> <br />13.5 Pts (45%) &mdash; Schema &amp; Contracts</div>
+        <div style="flex: 1 1 0%; min-width: 150px;"><strong>🤖 Part 3 Weight:</strong> <br />1.5 Pts (5%) &mdash; GenAI Audit</div>
+    </div>
+    <div style="margin-bottom: 40px;">
+        <h2 style="border-bottom: 2px solid #b7a57a; padding-bottom: 10px; color: #512888;">1. Scoring Breakdown (30-Point Scale)</h2>
+        <div style="overflow-x: auto;">
+            <table style="width: 100%; border-collapse: collapse; font-size: 0.92em;">
+                <thead>
+                    <tr style="background-color: #512888; color: white;">
+                        <th style="padding: 10px; text-align: left; border: 1px solid #dddddd;">Part / Sub-Item</th>
+                        <th style="padding: 10px; text-align: left; border: 1px solid #dddddd;">Topic / Deliverable</th>
+                        <th style="padding: 10px; text-align: center; border: 1px solid #dddddd;">Points</th>
+                        <th style="padding: 10px; text-align: center; border: 1px solid #dddddd;">Part Share</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>Part 1A</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;">Chunking Cost Model (fixed-window w/ stride <em>s</em>, sentence-boundary, structure-aware)</td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;"><strong>6.0 pts</strong></td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;" rowspan="3">15.0 pts (50%)</td>
+                    </tr>
+                    <tr style="background-color: #fafafa;">
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>Part 1B</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;">Index and Similarity Analysis (cosine/inner product, <code>IndexFlatIP</code>, IVF, HNSW, bi/cross-encoder latency)</td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;"><strong>4.5 pts</strong></td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>Part 1C</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;">Retrieval Evaluation Protocol (Precision@k, Recall@k, MRR, relevance protocol)</td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;"><strong>4.5 pts</strong></td>
+                    </tr>
+                    <tr style="background-color: #fafafa;">
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>Part 2A</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;">Record Schema and Provenance (JSON Schema Draft 2020-12 &amp; FAISS <code>IndexIDMap2</code>)</td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;"><strong>6.0 pts</strong></td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;" rowspan="3">13.5 pts (45%)</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>Part 2B</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;">Contracts and Invariants (<code>admit_document</code>, <code>vdb_upsert</code>, <code>EmbeddingCompleteness</code>, <code>NoOrphanEmbeddings</code>)</td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;"><strong>4.5 pts</strong></td>
+                    </tr>
+                    <tr style="background-color: #fafafa;">
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>Part 2C</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;">Section-Specific Ontology Deliverable (CIS 531 mapping / CIS 731 custom ontology)</td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;"><strong>3.0 pts</strong></td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>Part 3</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;">Generative AI Verification (<code>GenAI.pdf</code> / <code>"No GenAI Used"</code>)</td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;"><strong>1.5 pts</strong></td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;">1.5 pts (5%)</td>
+                    </tr>
+                    <tr style="background-color: #eef2f5; border-top: 2px solid #512888;">
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>TOTAL</strong></td>
+                        <td style="padding: 10px; border: 1px solid #dddddd;"><strong>Total PS 6 Score</strong></td>
+                        <td style="padding: 10px; text-align: center; color: #d64309; border: 1px solid #dddddd;"><strong>30 pts</strong></td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;"><strong>100%</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <div style="margin-bottom: 40px;">
+        <h2 style="border-bottom: 2px solid #b7a57a; padding-bottom: 10px; color: #512888;">2. Detailed Grading Criteria by Part</h2>
+        <div style="background-color: #ffffff; border-width: 1px 1px 1px 5px; border-style: solid; border-color: #dddddd #dddddd #dddddd #512888; border-radius: 6px; padding: 20px; margin-bottom: 25px;">
+            <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px dashed #dddddd; padding-bottom: 10px; margin-bottom: 15px;">
+                <h3 style="margin: 0; color: #512888;">Part 1: Chunking, Index, and Evaluation Analysis</h3>
+                <span style="background-color: #e3f2fd; color: #0d47a1; padding: 4px 12px; border-radius: 12px; font-size: 0.9em;">15 Points (50%)</span>
+            </div>
+            <ul style="padding-left: 20px; margin-bottom: 0; font-size: 0.93em;">
+                <li style="margin-bottom: 10px;"><strong>Chunking Cost Model (6 pts):</strong> Evaluates and compares fixed-window (with stride <em>s</em>), sentence-boundary, and structure-aware chunking methods. Accurately calculates chunks per document, index storage requirements (<em>N<sub>chunks</sub> &times; d &times; 4</em> bytes), overlap inflation factors (<em>1 / (1 &minus; &rho;)</em> where <em>&rho; = 1 &minus; s/n</em>), and establishes a defensible chunk-length cap tied to the embedding model's maximum sequence length and semantic granularity, grounded in sentence transformer representation principles.</li>
+                <li style="margin-bottom: 10px;"><strong>Index and Similarity Analysis (4.5 pts):</strong> Mathematically proves that cosine similarity equals the inner product for unit-normalized vectors and explains the exact search behavior of <code>IndexFlatIP</code>. Contrasts inverted file indexes (<code>IndexIVFFlat</code> with <code>nlist</code> and <code>nprobe</code>) and hierarchical navigable small world graphs (<code>IndexHNSWFlat</code> with <code>M</code> and <code>efSearch</code>) regarding query complexity, build/memory overhead, and recall degradation. Models bi-encoder retrieval with cross-encoder re-ranking latency (<em>T = T<sub>enc</sub> + T<sub>ann</sub> + k &middot; T<sub>ce</sub></em>), referencing standard semantic search documentation.</li>
+                <li><strong>Retrieval Evaluation Protocol (4.5 pts):</strong> Defines ranked-retrieval metrics including Precision@k, Recall@k, and Mean Reciprocal Rank (MRR) for semantic and few-shot retrieval. Establishes a clear relevance-judgment protocol for relevant chunks, drawing from standard information retrieval and language processing evaluation methodologies (Jurafsky &amp; Martin, Ch. 11). Correctly distinguishes between gradable metrics and those requiring gold standards.</li>
+            </ul>
+        </div>
+        <div style="background-color: #ffffff; border-width: 1px 1px 1px 5px; border-style: solid; border-color: #dddddd #dddddd #dddddd #512888; border-radius: 6px; padding: 20px; margin-bottom: 25px;">
+            <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px dashed #dddddd; padding-bottom: 10px; margin-bottom: 15px;">
+                <h3 style="margin: 0; color: #512888;">Part 2: Schema and Contracts</h3>
+                <span style="background-color: #e3f2fd; color: #0d47a1; padding: 4px 12px; border-radius: 12px; font-size: 0.9em;">13.5 Points (45%)</span>
+            </div>
+            <ul style="padding-left: 20px; margin-bottom: 0; font-size: 0.93em;">
+                <li style="margin-bottom: 10px;"><strong>Record Schema and Provenance (6 pts):</strong> Specifies a complete JSON Schema (Draft 2020-12) extending chunk records with required provenance fields (<code>chunk_id</code>, <code>doc_id</code>, <code>source_hash</code>, <code>license_class</code>, <code>corpus_type</code>, temporal metadata, <code>trope_ids[]</code>, embedding metadata, and vector representations). Any schema aligned with an approved PS4 term project topic is fully accepted. Details the FAISS int64-id to string <code>chunk_id</code> mapping layer (<code>IndexIDMap2</code>) with proper update and delete semantics.</li>
+                <li style="margin-bottom: 10px;"><strong>Contracts and Invariants (4.5 pts):</strong> Writes precise programmatic contracts for <code>admit_document</code> (preconditions on license/provenance classes) and <code>vdb_upsert</code> (ensuring exactly one vector per <code>chunk_id</code>), successfully implementing <code>EmbeddingCompleteness</code> and <code>NoOrphanEmbeddings</code> invariants with clear plain-language descriptions.</li>
+                <li><strong>Section-Specific Ontology Deliverable (3 pt):</strong>
+                    <ul style="margin-top: 6px; padding-left: 20px;">
+                        <li style="margin-bottom: 4px;"><strong>CIS 531 Tracks:</strong> Provides a complete and accurate mapping table connecting project-specific fields to the standard ontology classes without unauthorized structural modifications.</li>
+                        <li><strong>CIS 731 Tracks:</strong> Derives a coherent custom ontology (class hierarchy, relation types, and cardinalities) with justified granularity and well-formulated competency questions.</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+        <div style="background-color: #ffffff; border-width: 1px 1px 1px 5px; border-style: solid; border-color: #dddddd #dddddd #dddddd #512888; border-radius: 6px; padding: 20px;">
+            <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px dashed #dddddd; padding-bottom: 10px; margin-bottom: 15px;">
+                <h3 style="margin: 0; color: #512888;">Part 3: Generative AI Verification</h3>
+                <span style="background-color: #e3f2fd; color: #0d47a1; padding: 4px 12px; border-radius: 12px; font-size: 0.9em;">1.5 Points (5%)</span>
+            </div>
+            <ul style="padding-left: 20px; margin-bottom: 0; font-size: 0.93em;">
+                <li><strong>GenAI Audit &amp; Compliance (1.5 pts):</strong> Includes a valid <code>GenAI.pdf</code> interaction log documenting adherence to the course Generative AI Kit workflow or an explicit, compliant <code>"No GenAI Used"</code> statement.</li>
+            </ul>
+        </div>
+    </div>
+    <div style="margin-bottom: 40px;">
+        <h2 style="border-bottom: 2px solid #b7a57a; padding-bottom: 10px; color: #512888;">3. Canvas Comment Feedback Table Template</h2>
+        <p style="font-size: 0.94em;">Copy and populate the table below when entering grader feedback for PS 6:</p>
+        <div style="overflow-x: auto;">
+            <table style="width: 100%; border-collapse: collapse; font-family: 'Aptos', sans-serif; font-size: 14px;">
+                <thead>
+                    <tr style="background-color: #4b2e83; color: white;">
+                        <th style="padding: 10px; text-align: left; border: 1px solid #dddddd;">Evaluation Category</th>
+                        <th style="padding: 10px; text-align: center; border: 1px solid #dddddd;">Max Pts</th>
+                        <th style="padding: 10px; text-align: center; border: 1px solid #dddddd;">Awarded</th>
+                        <th style="padding: 10px; text-align: left; border: 1px solid #dddddd;">Specific Evaluative Feedback &amp; Notes</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 8px; border: 1px solid #dddddd;"><strong>Part 1A: Chunking Cost Model</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">6.0</td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">[SCORE]</td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">[Insert feedback on fixed, sentence, and structure-aware chunking storage derivations and overlap factors]</td>
+                    </tr>
+                    <tr style="background-color: #f9f9f9;">
+                        <td style="padding: 8px; border: 1px solid #dddddd;"><strong>Part 1B: Index &amp; Similarity Analysis</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">4.5</td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">[SCORE]</td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">[Insert feedback on inner product/cosine equivalence, IVF vs. HNSW trade-offs, and re-ranking latency modeling]</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px; border: 1px solid #dddddd;"><strong>Part 1C: Retrieval Evaluation Protocol</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">4.5</td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">[SCORE]</td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">[Insert feedback on P@k, Recall@k, MRR definitions, and relevance-judgment protocol]</td>
+                    </tr>
+                    <tr style="background-color: #f9f9f9;">
+                        <td style="padding: 8px; border: 1px solid #dddddd;"><strong>Part 2A: Record Schema &amp; Provenance Mapping</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">6.0</td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">[SCORE]</td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">[Insert feedback on JSON Schema validation, provenance fields, and IndexIDMap2 ID mapping layer]</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px; border: 1px solid #dddddd;"><strong>Part 2B: Contracts &amp; Invariants</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">4.5</td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">[SCORE]</td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">[Insert feedback on admit_document and vdb_upsert contracts implementing completeness/orphan checks]</td>
+                    </tr>
+                    <tr style="background-color: #f9f9f9;">
+                        <td style="padding: 8px; border: 1px solid #dddddd;"><strong>Part 2C: Ontology Deliverable (531 Mapping / 731 Custom)</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">3.0</td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">[SCORE]</td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">[Insert feedback on track-specific ontology compliance or derivation and competency questions]</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px; border: 1px solid #dddddd;"><strong>Part 3: Generative AI Audit Log (GenAI.pdf / Attestation)</strong></td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">1.5</td>
+                        <td style="padding: 8px; text-align: center; border: 1px solid #dddddd;">[SCORE]</td>
+                        <td style="padding: 8px; border: 1px solid #dddddd;">[Insert feedback on audit log compliance]</td>
+                    </tr>
+                    <tr style="background-color: #4b2e83; color: white;">
+                        <td style="padding: 10px; border: 1px solid #dddddd;">TOTAL SCORE</td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;">30</td>
+                        <td style="padding: 10px; text-align: center; border: 1px solid #dddddd;">[TOTAL]/30</td>
+                        <td>Final Assessment &amp; Readiness for MP 7 (Few-Shot Trope/Genre Classification)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <div style="background-color: #eef2f5; padding: 20px 30px; border-top: 2px solid #b7a57a; text-align: center; font-size: 14px; line-height: 1.8; border-radius: 6px; margin-bottom: 25px;"><strong style="color: #512888; display: block; margin-bottom: 5px;">CIS 531 / 731 Term Project Ecosystem</strong> <a style="color: #512888; text-decoration: none;" href="https://k-state.instructure.com/courses/201513/pages/term-project-guidelines" data-api-endpoint="https://k-state.instructure.com/api/v1/courses/201513/pages/term-project-guidelines" data-api-returntype="Page">Guidelines</a> &nbsp;|&nbsp; <a style="color: #512888; text-decoration: none;" href="https://k-state.instructure.com/courses/201513/pages/term-project-taxonomy" data-api-endpoint="https://k-state.instructure.com/api/v1/courses/201513/pages/term-project-taxonomy" data-api-returntype="Page">3x5x5 Taxonomy</a> &nbsp;|&nbsp; <a style="color: #512888; text-decoration: none;" href="https://k-state.instructure.com/courses/201513/pages/term-project-data-sourcing-guide" data-api-endpoint="https://k-state.instructure.com/api/v1/courses/201513/pages/term-project-data-sourcing-guide" data-api-returntype="Page">Data Sourcing Guide</a> &nbsp;|&nbsp; <a style="color: #512888; text-decoration: none;" href="https://k-state.instructure.com/courses/201513/pages/generative-ai-kit" data-api-endpoint="https://k-state.instructure.com/api/v1/courses/201513/pages/generative-ai-kit" data-api-returntype="Page">GenAI Kit</a></div>
+    <div style="margin-top: 20px;"><a style="display: block; width: auto; background-color: #f8f9fa; color: #444444; padding: 15px; text-align: center; text-decoration: none; border-radius: 8px; margin-bottom: 15px; font-size: 1.1em; border: 1px solid #cccccc;" href="https://k-state.instructure.com/courses/201513"> 🏠 Return to Course Home </a>
+        <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;"><a style="flex: 1 1 0%; max-width: 250px; background-color: #f0f0f0; color: #444444; border-radius: 8px; display: flex; align-items: center; justify-content: center; text-decoration: none; font-size: 1.05em; padding: 10px; border: 1px solid #dddddd;" title="Up to Module" href="https://k-state.instructure.com/courses/201513/modules" data-api-endpoint="https://k-state.instructure.com/api/v1/courses/201513/modules" data-api-returntype="[Module]"> <span style="font-size: 1.2em; margin-right: 8px;">⬆️</span> Course Modules </a> <a style="flex: 1 1 0%; max-width: 250px; background-color: #f0f0f0; color: #444444; border-radius: 8px; display: flex; align-items: center; justify-content: center; text-decoration: none; font-size: 1.05em; padding: 10px; border: 1px solid #dddddd;" title="Term Project Guidelines" href="https://k-state.instructure.com/courses/201513/pages/term-project-guidelines" data-api-endpoint="https://k-state.instructure.com/api/v1/courses/201513/pages/term-project-guidelines" data-api-returntype="Page"> <span style="font-size: 1.2em; margin-right: 8px;">⏫</span> Project Hub </a></div>
+    </div>
+</div>
