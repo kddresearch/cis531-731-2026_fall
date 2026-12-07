@@ -1,7 +1,7 @@
 <!--
 yaml_schema_version: "2.2"
-document_version: "3.5"
-document_last_updated_date: "2026-12-05"
+document_version: "3.6"
+document_last_updated_date: "2026-12-07"
 -->
 
 <br>
@@ -91,12 +91,10 @@ All Teaching Assistants and GRAs operating in this repository fall under the KDD
 <summary><b>Click to expand: Course Repository Template Directory Tree</b></summary>
 
 ```
-Folder PATH listing for volume OS
-Volume serial number is DC87-33C6
+Folder PATH listing for volume Windows
+Volume serial number is 60E2-4FEF
 C:.
-|   propagation_log_G.txt
-|   propagation_log_H.txt
-|   propagation_log_I.txt
+|   propagation_log.txt
 |   README.md
 |   structure_dump.txt
 |   
@@ -155,6 +153,7 @@ C:.
 |   |       hw12_final_deliverables.md
 |   |       hw1_devcontainer_bringup_architecture.html
 |   |       hw1_devcontainer_bringup_architecture.md
+|   |       hw1_grading_rubric.html
 |   |       hw1_grading_rubric.md
 |   |       hw1_model_solution.html
 |   |       hw1_model_solution.ipynb
@@ -173,9 +172,11 @@ C:.
 |   |       lab7.ipynb
 |   |       ps11_ethics_storytelling_dashboards.html
 |   |       ps11_ethics_storytelling_dashboards.md
+|   |       ps4_grading_rubric.html
 |   |       ps4_grading_rubric.md
 |   |       ps4_proposal.html
 |   |       ps4_proposal.md
+|   |       ps6_grading_rubric.html
 |   |       ps6_grading_rubric.md
 |   |       ps6_semantic_search_vdb_schema.html
 |   |       ps6_semantic_search_vdb_schema.md
@@ -191,18 +192,23 @@ C:.
 |   |       mp10_interpretability_metrics.md
 |   |       mp2_devcontainer_deployment_manifest_verification.html
 |   |       mp2_devcontainer_deployment_manifest_verification.md
+|   |       mp2_grading_rubric.html
 |   |       mp2_grading_rubric.md
 |   |       mp2_model_solution.ipynb
+|   |       mp3_grading_rubric.html
 |   |       mp3_grading_rubric.md
 |   |       mp3_model_solution.ipynb
 |   |       mp3_real_time_asr_vector_database_ingestion.html
 |   |       mp3_real_time_asr_vector_database_ingestion.md
+|   |       mp5_grading_rubric.html
 |   |       mp5_grading_rubric.md
 |   |       mp5_model_solution.ipynb
 |   |       mp5_structured_streaming.html
 |   |       mp5_structured_streaming.md
 |   |       mp7_genre_classification.html
 |   |       mp7_genre_classification.md
+|   |       mp7_grading_rubric.html
+|   |       mp7_grading_rubric.md
 |   |       mp9_rag_classification_gold_standard.html
 |   |       mp9_rag_classification_gold_standard.md
 |   |       verify_env.py
@@ -412,6 +418,7 @@ C:.
 |   |       golden_template.html
 |   |       golden_template_universal_assignment_index_page.html
 |   |       golden_template_universal_assignment_page.html
+|   |       golden_template_universal_grading_rubric.html
 |   |       golden_template_universal_lecture_index_page.html
 |   |       golden_template_universal_lecture_page.html
 |   |       golden_template_universal_module_index_page.html
@@ -436,9 +443,12 @@ C:.
     |       Dockerfile
     |       
     +---obtain
-    |       fetch_term_project_corpus.py
-    |       README.md
-    |       
+    |   |   fetch_term_project_corpus.py
+    |   |   README.md
+    |   |   
+    |   \---data
+    |       \---raw_corpus
+    |           \---texts
     \---rubrics
             ps4_proposal_feedback_rubric.md            
 ```
