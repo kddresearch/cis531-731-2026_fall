@@ -1,0 +1,104 @@
+{
+  "project": "IEEE-CIS Fraud Detection (CIS 731 term project: Genesis Joseph & Tatenda)",
+  "provider": "Kaggle competition 'ieee-fraud-detection' (data from Vesta Corporation, sponsored by IEEE Computational Intelligence Society)",
+  "source_url": "https://www.kaggle.com/competitions/ieee-fraud-detection/data",
+  "rules_url": "https://www.kaggle.com/competitions/ieee-fraud-detection/rules",
+  "data_use_terms": {
+    "quoted_rule": "You may access and use the Competition Data for non-commercial purposes only, including for participating in the Competition and on Kaggle.com forums, and for academic research and education.",
+    "rules_section": "B.7 Competition Data",
+    "verified_on": "2026-12-09",
+    "rules_accepted_by": [
+      "Genesis Joseph (Kaggle CLI 403 resolved after acceptance, Nov 2026)",
+      "Tatenda (Databricks download)"
+    ],
+    "redistribution": "raw CSVs git-ignored; AUDIT FINDING: row-level silver Parquet files are committed to the GitHub repo (present in the mp9-submission tag archive) - remove from git and history, confirm repo visibility"
+  },
+  "license_class": null,
+  "license_class_note": "course license class not assigned; PS 8 risk R5 asked the instructor, answer pending",
+  "whitelist_id": null,
+  "license_verification_status": "rules verified; course whitelist classification pending instructor confirmation",
+  "file_pinning": {
+    "kaggle_file_date": "2019-12-11",
+    "method": "byte size + SHA-256 (full hashes in PS 8 interim/results.json)",
+    "files": [
+      {
+        "name": "train_transaction.csv",
+        "bytes": 683351067,
+        "sha256_prefix": "3a5c83ab"
+      },
+      {
+        "name": "train_identity.csv",
+        "bytes": 26529680,
+        "sha256_prefix": "b63c725d"
+      },
+      {
+        "name": "test_transaction.csv",
+        "bytes": 613194934,
+        "sha256_prefix": "2a8e51f1"
+      },
+      {
+        "name": "test_identity.csv",
+        "bytes": 25797161,
+        "sha256_prefix": "3e5978cb"
+      }
+    ]
+  },
+  "tables": [
+    "train_transaction",
+    "train_identity",
+    "test_transaction",
+    "test_identity"
+  ],
+  "sensitive_attributes": {
+    "card": [
+      "card1",
+      "card2",
+      "card3",
+      "card4",
+      "card5",
+      "card6"
+    ],
+    "address_and_distance": [
+      "addr1",
+      "addr2",
+      "dist1",
+      "dist2"
+    ],
+    "email_domains": [
+      "P_emaildomain",
+      "R_emaildomain"
+    ],
+    "device_and_browser": [
+      "DeviceType",
+      "DeviceInfo",
+      "id_30",
+      "id_31",
+      "id_33"
+    ],
+    "note": "Vesta masked the names of the identity features and its engineered features for anonymization; email fields hold only domains (e.g. gmail.com), not addresses; card1-card6 encode card type, category, issuing bank and country. These fields are not direct identifiers, but they can act as quasi-identifiers or as proxies for location and income.",
+    "sources": [
+      "https://www.paperswithcode.com/dataset/ieee-cis-fraud-detection",
+      "https://www.github.com/shejz/IEEE-CIS-Fraud-Detection"
+    ]
+  },
+  "retention_policy": {
+    "bronze": null,
+    "silver": null,
+    "derived_results": null,
+    "status": "pending_confirmation",
+    "proposal": "see privacy_policy.md (proposal, not yet agreed with teammate)"
+  },
+  "gold_set": {
+    "file": "MP10/data/gold_adjudicated.jsonl",
+    "n": 50,
+    "labels": "dataset isFraud, as provided by Vesta (labeling process not published in detail)",
+    "human_adjudication": "not performed; instructor acceptance pending"
+  },
+  "silver_pool": {
+    "file": "MP10/data/silver_pool.jsonl",
+    "n": 1000,
+    "labels": "3 labeling functions, majority vote",
+    "source": "silver",
+    "grading_eligible": false
+  }
+}

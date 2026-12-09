@@ -1,0 +1,1926 @@
+{
+ "source": "recomputed with the MP 10 harness (seed 42)",
+ "generated_utc": "2026-12-09T20:19:46+00:00",
+ "systems": {
+  "P": {
+   "evaluated_on": "balanced calibration holdout (n=1,000)",
+   "temperature_T": 0.8120467454295245,
+   "methods": {
+    "raw": {
+     "ece_10": 0.06672033227980136,
+     "ece_15": 0.07508470405638219,
+     "bins_10": [
+      {
+       "bin": 0,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 1,
+       "count": 5,
+       "confidence": 0.1975106418132782,
+       "observed": 0.4
+      },
+      {
+       "bin": 2,
+       "count": 240,
+       "confidence": 0.251164696055154,
+       "observed": 0.275
+      },
+      {
+       "bin": 3,
+       "count": 155,
+       "confidence": 0.34476867222016855,
+       "observed": 0.2838709677419355
+      },
+      {
+       "bin": 4,
+       "count": 175,
+       "confidence": 0.45247112597737993,
+       "observed": 0.45714285714285713
+      },
+      {
+       "bin": 5,
+       "count": 178,
+       "confidence": 0.5507588764924681,
+       "observed": 0.6179775280898876
+      },
+      {
+       "bin": 6,
+       "count": 185,
+       "confidence": 0.6503170496708638,
+       "observed": 0.772972972972973
+      },
+      {
+       "bin": 7,
+       "count": 62,
+       "confidence": 0.7246056516324321,
+       "observed": 0.967741935483871
+      },
+      {
+       "bin": 8,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 9,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      }
+     ],
+     "bins_15": [
+      {
+       "bin": 0,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 1,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 2,
+       "count": 5,
+       "confidence": 0.1975106418132782,
+       "observed": 0.4
+      },
+      {
+       "bin": 3,
+       "count": 160,
+       "confidence": 0.23571542790159583,
+       "observed": 0.26875
+      },
+      {
+       "bin": 4,
+       "count": 149,
+       "confidence": 0.298298487727274,
+       "observed": 0.2684563758389262
+      },
+      {
+       "bin": 5,
+       "count": 86,
+       "confidence": 0.36695032688074336,
+       "observed": 0.313953488372093
+      },
+      {
+       "bin": 6,
+       "count": 114,
+       "confidence": 0.43523795876586646,
+       "observed": 0.39473684210526316
+      },
+      {
+       "bin": 7,
+       "count": 121,
+       "confidence": 0.50050819585146,
+       "observed": 0.628099173553719
+      },
+      {
+       "bin": 8,
+       "count": 118,
+       "confidence": 0.5681263395285202,
+       "observed": 0.5847457627118644
+      },
+      {
+       "bin": 9,
+       "count": 117,
+       "confidence": 0.6324444453940432,
+       "observed": 0.7350427350427351
+      },
+      {
+       "bin": 10,
+       "count": 113,
+       "confidence": 0.6949426779704811,
+       "observed": 0.8849557522123894
+      },
+      {
+       "bin": 11,
+       "count": 17,
+       "confidence": 0.7476283452090096,
+       "observed": 1.0
+      },
+      {
+       "bin": 12,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 13,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 14,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      }
+     ]
+    },
+    "temperature": {
+     "ece_10": 0.05675060745221621,
+     "ece_15": 0.07596734696351012,
+     "bins_10": [
+      {
+       "bin": 0,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 1,
+       "count": 116,
+       "confidence": 0.17951945183610274,
+       "observed": 0.29310344827586204
+      },
+      {
+       "bin": 2,
+       "count": 200,
+       "confidence": 0.24776823938957207,
+       "observed": 0.265
+      },
+      {
+       "bin": 3,
+       "count": 103,
+       "confidence": 0.34887969045515066,
+       "observed": 0.34951456310679613
+      },
+      {
+       "bin": 4,
+       "count": 156,
+       "confidence": 0.44774570869405467,
+       "observed": 0.4423076923076923
+      },
+      {
+       "bin": 5,
+       "count": 148,
+       "confidence": 0.5523911921898773,
+       "observed": 0.6283783783783784
+      },
+      {
+       "bin": 6,
+       "count": 146,
+       "confidence": 0.6504818771320593,
+       "observed": 0.6986301369863014
+      },
+      {
+       "bin": 7,
+       "count": 127,
+       "confidence": 0.7389870330579981,
+       "observed": 0.8976377952755905
+      },
+      {
+       "bin": 8,
+       "count": 4,
+       "confidence": 0.8024017481313059,
+       "observed": 1.0
+      },
+      {
+       "bin": 9,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      }
+     ],
+     "bins_15": [
+      {
+       "bin": 0,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 1,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 2,
+       "count": 116,
+       "confidence": 0.17951945183610274,
+       "observed": 0.29310344827586204
+      },
+      {
+       "bin": 3,
+       "count": 136,
+       "confidence": 0.23146069543097164,
+       "observed": 0.2647058823529412
+      },
+      {
+       "bin": 4,
+       "count": 97,
+       "confidence": 0.2935553309131307,
+       "observed": 0.25773195876288657
+      },
+      {
+       "bin": 5,
+       "count": 70,
+       "confidence": 0.3647819188229871,
+       "observed": 0.4
+      },
+      {
+       "bin": 6,
+       "count": 109,
+       "confidence": 0.43102599278298886,
+       "observed": 0.3669724770642202
+      },
+      {
+       "bin": 7,
+       "count": 95,
+       "confidence": 0.5015344160150015,
+       "observed": 0.631578947368421
+      },
+      {
+       "bin": 8,
+       "count": 100,
+       "confidence": 0.5697462426560345,
+       "observed": 0.62
+      },
+      {
+       "bin": 9,
+       "count": 96,
+       "confidence": 0.6335168912171645,
+       "observed": 0.6458333333333334
+      },
+      {
+       "bin": 10,
+       "count": 111,
+       "confidence": 0.7006488415475057,
+       "observed": 0.8108108108108109
+      },
+      {
+       "bin": 11,
+       "count": 66,
+       "confidence": 0.7610918831973553,
+       "observed": 0.9696969696969697
+      },
+      {
+       "bin": 12,
+       "count": 4,
+       "confidence": 0.8024017481313059,
+       "observed": 1.0
+      },
+      {
+       "bin": 13,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 14,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      }
+     ]
+    },
+    "isotonic": {
+     "ece_10": 0.03303713407469736,
+     "ece_15": 0.03326319904416887,
+     "bins_10": [
+      {
+       "bin": 0,
+       "count": 2,
+       "confidence": 0.017924669142144842,
+       "observed": 0.0
+      },
+      {
+       "bin": 1,
+       "count": 2,
+       "confidence": 0.15577806954076656,
+       "observed": 0.5
+      },
+      {
+       "bin": 2,
+       "count": 418,
+       "confidence": 0.2666799538709033,
+       "observed": 0.2942583732057416
+      },
+      {
+       "bin": 3,
+       "count": 1,
+       "confidence": 0.30933302243049093,
+       "observed": 1.0
+      },
+      {
+       "bin": 4,
+       "count": 148,
+       "confidence": 0.4535366565061367,
+       "observed": 0.42567567567567566
+      },
+      {
+       "bin": 5,
+       "count": 12,
+       "confidence": 0.5656634507245023,
+       "observed": 0.75
+      },
+      {
+       "bin": 6,
+       "count": 187,
+       "confidence": 0.6476683937823833,
+       "observed": 0.6096256684491979
+      },
+      {
+       "bin": 7,
+       "count": 12,
+       "confidence": 0.7481803465050881,
+       "observed": 0.8333333333333334
+      },
+      {
+       "bin": 8,
+       "count": 218,
+       "confidence": 0.8182426358600741,
+       "observed": 0.8440366972477065
+      },
+      {
+       "bin": 9,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      }
+     ],
+     "bins_15": [
+      {
+       "bin": 0,
+       "count": 2,
+       "confidence": 0.017924669142144842,
+       "observed": 0.0
+      },
+      {
+       "bin": 1,
+       "count": 1,
+       "confidence": 0.11303248473572981,
+       "observed": 0.0
+      },
+      {
+       "bin": 2,
+       "count": 1,
+       "confidence": 0.1985236543458033,
+       "observed": 1.0
+      },
+      {
+       "bin": 3,
+       "count": 305,
+       "confidence": 0.255591054313099,
+       "observed": 0.2754098360655738
+      },
+      {
+       "bin": 4,
+       "count": 114,
+       "confidence": 0.2967217734646742,
+       "observed": 0.3508771929824561
+      },
+      {
+       "bin": 5,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 6,
+       "count": 148,
+       "confidence": 0.4535366565061367,
+       "observed": 0.42567567567567566
+      },
+      {
+       "bin": 7,
+       "count": 1,
+       "confidence": 0.5245935447281074,
+       "observed": 1.0
+      },
+      {
+       "bin": 8,
+       "count": 11,
+       "confidence": 0.5693970785423563,
+       "observed": 0.7272727272727273
+      },
+      {
+       "bin": 9,
+       "count": 187,
+       "confidence": 0.6476683937823833,
+       "observed": 0.6096256684491979
+      },
+      {
+       "bin": 10,
+       "count": 1,
+       "confidence": 0.7281641580610567,
+       "observed": 1.0
+      },
+      {
+       "bin": 11,
+       "count": 11,
+       "confidence": 0.75,
+       "observed": 0.8181818181818182
+      },
+      {
+       "bin": 12,
+       "count": 218,
+       "confidence": 0.8182426358600741,
+       "observed": 0.8440366972477065
+      },
+      {
+       "bin": 13,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 14,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      }
+     ]
+    }
+   }
+  },
+  "R5": {
+   "evaluated_on": "balanced calibration holdout (n=1,000)",
+   "temperature_T": 1.2549095402275892,
+   "methods": {
+    "raw": {
+     "ece_10": 0.049499999999999954,
+     "ece_15": 0.049499999999999954,
+     "bins_10": [
+      {
+       "bin": 0,
+       "count": 127,
+       "confidence": 0.08333333333333336,
+       "observed": 0.2283464566929134
+      },
+      {
+       "bin": 1,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 2,
+       "count": 181,
+       "confidence": 0.25,
+       "observed": 0.27071823204419887
+      },
+      {
+       "bin": 3,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 4,
+       "count": 218,
+       "confidence": 0.4166666666666667,
+       "observed": 0.3944954128440367
+      },
+      {
+       "bin": 5,
+       "count": 177,
+       "confidence": 0.5833333333333334,
+       "observed": 0.4915254237288136
+      },
+      {
+       "bin": 6,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 7,
+       "count": 147,
+       "confidence": 0.75,
+       "observed": 0.7687074829931972
+      },
+      {
+       "bin": 8,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 9,
+       "count": 150,
+       "confidence": 0.9166666666666669,
+       "observed": 0.94
+      }
+     ],
+     "bins_15": [
+      {
+       "bin": 0,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 1,
+       "count": 127,
+       "confidence": 0.08333333333333336,
+       "observed": 0.2283464566929134
+      },
+      {
+       "bin": 2,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 3,
+       "count": 181,
+       "confidence": 0.25,
+       "observed": 0.27071823204419887
+      },
+      {
+       "bin": 4,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 5,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 6,
+       "count": 218,
+       "confidence": 0.4166666666666667,
+       "observed": 0.3944954128440367
+      },
+      {
+       "bin": 7,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 8,
+       "count": 177,
+       "confidence": 0.5833333333333334,
+       "observed": 0.4915254237288136
+      },
+      {
+       "bin": 9,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 10,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 11,
+       "count": 147,
+       "confidence": 0.75,
+       "observed": 0.7687074829931972
+      },
+      {
+       "bin": 12,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 13,
+       "count": 150,
+       "confidence": 0.9166666666666669,
+       "observed": 0.94
+      },
+      {
+       "bin": 14,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      }
+     ]
+    },
+    "temperature": {
+     "ece_10": 0.05820430327734372,
+     "ece_15": 0.05820430327734372,
+     "bins_10": [
+      {
+       "bin": 0,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 1,
+       "count": 127,
+       "confidence": 0.12888973936164452,
+       "observed": 0.2283464566929134
+      },
+      {
+       "bin": 2,
+       "count": 181,
+       "confidence": 0.2941212506910151,
+       "observed": 0.27071823204419887
+      },
+      {
+       "bin": 3,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 4,
+       "count": 218,
+       "confidence": 0.4333675376920232,
+       "observed": 0.3944954128440367
+      },
+      {
+       "bin": 5,
+       "count": 177,
+       "confidence": 0.5666324623079768,
+       "observed": 0.4915254237288136
+      },
+      {
+       "bin": 6,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 7,
+       "count": 147,
+       "confidence": 0.7058787493089849,
+       "observed": 0.7687074829931972
+      },
+      {
+       "bin": 8,
+       "count": 150,
+       "confidence": 0.8711102606383554,
+       "observed": 0.94
+      },
+      {
+       "bin": 9,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      }
+     ],
+     "bins_15": [
+      {
+       "bin": 0,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 1,
+       "count": 127,
+       "confidence": 0.12888973936164452,
+       "observed": 0.2283464566929134
+      },
+      {
+       "bin": 2,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 3,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 4,
+       "count": 181,
+       "confidence": 0.2941212506910151,
+       "observed": 0.27071823204419887
+      },
+      {
+       "bin": 5,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 6,
+       "count": 218,
+       "confidence": 0.4333675376920232,
+       "observed": 0.3944954128440367
+      },
+      {
+       "bin": 7,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 8,
+       "count": 177,
+       "confidence": 0.5666324623079768,
+       "observed": 0.4915254237288136
+      },
+      {
+       "bin": 9,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 10,
+       "count": 147,
+       "confidence": 0.7058787493089849,
+       "observed": 0.7687074829931972
+      },
+      {
+       "bin": 11,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 12,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 13,
+       "count": 150,
+       "confidence": 0.8711102606383554,
+       "observed": 0.94
+      },
+      {
+       "bin": 14,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      }
+     ]
+    },
+    "isotonic": {
+     "ece_10": 0.057328871751683864,
+     "ece_15": 0.057328871751683864,
+     "bins_10": [
+      {
+       "bin": 0,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 1,
+       "count": 127,
+       "confidence": 0.15217391304347816,
+       "observed": 0.2283464566929134
+      },
+      {
+       "bin": 2,
+       "count": 181,
+       "confidence": 0.29569892473118287,
+       "observed": 0.27071823204419887
+      },
+      {
+       "bin": 3,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 4,
+       "count": 218,
+       "confidence": 0.44635193133047213,
+       "observed": 0.3944954128440367
+      },
+      {
+       "bin": 5,
+       "count": 177,
+       "confidence": 0.5590062111801242,
+       "observed": 0.4915254237288136
+      },
+      {
+       "bin": 6,
+       "count": 147,
+       "confidence": 0.6589147286821706,
+       "observed": 0.7687074829931972
+      },
+      {
+       "bin": 7,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 8,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 9,
+       "count": 150,
+       "confidence": 0.9150326797385621,
+       "observed": 0.94
+      }
+     ],
+     "bins_15": [
+      {
+       "bin": 0,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 1,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 2,
+       "count": 127,
+       "confidence": 0.15217391304347816,
+       "observed": 0.2283464566929134
+      },
+      {
+       "bin": 3,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 4,
+       "count": 181,
+       "confidence": 0.29569892473118287,
+       "observed": 0.27071823204419887
+      },
+      {
+       "bin": 5,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 6,
+       "count": 218,
+       "confidence": 0.44635193133047213,
+       "observed": 0.3944954128440367
+      },
+      {
+       "bin": 7,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 8,
+       "count": 177,
+       "confidence": 0.5590062111801242,
+       "observed": 0.4915254237288136
+      },
+      {
+       "bin": 9,
+       "count": 147,
+       "confidence": 0.6589147286821706,
+       "observed": 0.7687074829931972
+      },
+      {
+       "bin": 10,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 11,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 12,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 13,
+       "count": 150,
+       "confidence": 0.9150326797385621,
+       "observed": 0.94
+      },
+      {
+       "bin": 14,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      }
+     ]
+    }
+   }
+  },
+  "L": {
+   "evaluated_on": "test_period (n=20,000, natural fraud rate)",
+   "temperature_T": 0.6791278845477283,
+   "methods": {
+    "raw": {
+     "ece_10": 0.2514843278179178,
+     "ece_15": 0.25148432781791785,
+     "bins_10": [
+      {
+       "bin": 0,
+       "count": 4842,
+       "confidence": 0.0612615334484203,
+       "observed": 0.004337050805452293
+      },
+      {
+       "bin": 1,
+       "count": 4095,
+       "confidence": 0.148498400285276,
+       "observed": 0.010012210012210013
+      },
+      {
+       "bin": 2,
+       "count": 3748,
+       "confidence": 0.24755768035414252,
+       "observed": 0.015474919957310566
+      },
+      {
+       "bin": 3,
+       "count": 2469,
+       "confidence": 0.3445190213840951,
+       "observed": 0.02551640340218712
+      },
+      {
+       "bin": 4,
+       "count": 1372,
+       "confidence": 0.4457355501787308,
+       "observed": 0.03571428571428571
+      },
+      {
+       "bin": 5,
+       "count": 989,
+       "confidence": 0.5479619991188706,
+       "observed": 0.043478260869565216
+      },
+      {
+       "bin": 6,
+       "count": 858,
+       "confidence": 0.6476372079554693,
+       "observed": 0.06526806526806526
+      },
+      {
+       "bin": 7,
+       "count": 700,
+       "confidence": 0.7447705039807728,
+       "observed": 0.08571428571428572
+      },
+      {
+       "bin": 8,
+       "count": 486,
+       "confidence": 0.8478878009221191,
+       "observed": 0.1728395061728395
+      },
+      {
+       "bin": 9,
+       "count": 441,
+       "confidence": 0.9544772608480215,
+       "observed": 0.5487528344671202
+      }
+     ],
+     "bins_15": [
+      {
+       "bin": 0,
+       "count": 2763,
+       "confidence": 0.04528021091262267,
+       "observed": 0.004705030763662686
+      },
+      {
+       "bin": 1,
+       "count": 3550,
+       "confidence": 0.09646558849114767,
+       "observed": 0.005633802816901409
+      },
+      {
+       "bin": 2,
+       "count": 2624,
+       "confidence": 0.16660336594142747,
+       "observed": 0.011051829268292682
+      },
+      {
+       "bin": 3,
+       "count": 2670,
+       "confidence": 0.23329954716038614,
+       "observed": 0.0149812734082397
+      },
+      {
+       "bin": 4,
+       "count": 2035,
+       "confidence": 0.29823201924049886,
+       "observed": 0.016707616707616706
+      },
+      {
+       "bin": 5,
+       "count": 1512,
+       "confidence": 0.36286488074868445,
+       "observed": 0.031084656084656083
+      },
+      {
+       "bin": 6,
+       "count": 973,
+       "confidence": 0.43050010323156923,
+       "observed": 0.02877697841726619
+      },
+      {
+       "bin": 7,
+       "count": 751,
+       "confidence": 0.49843398335770506,
+       "observed": 0.041278295605858856
+      },
+      {
+       "bin": 8,
+       "count": 637,
+       "confidence": 0.5655935165272028,
+       "observed": 0.05180533751962323
+      },
+      {
+       "bin": 9,
+       "count": 599,
+       "confidence": 0.63230406611113,
+       "observed": 0.06844741235392321
+      },
+      {
+       "bin": 10,
+       "count": 534,
+       "confidence": 0.6996681734863739,
+       "observed": 0.06554307116104868
+      },
+      {
+       "bin": 11,
+       "count": 425,
+       "confidence": 0.7638567928706899,
+       "observed": 0.09411764705882353
+      },
+      {
+       "bin": 12,
+       "count": 340,
+       "confidence": 0.8329519841600866,
+       "observed": 0.14705882352941177
+      },
+      {
+       "bin": 13,
+       "count": 290,
+       "confidence": 0.8994534749409248,
+       "observed": 0.27586206896551724
+      },
+      {
+       "bin": 14,
+       "count": 297,
+       "confidence": 0.9729049189724907,
+       "observed": 0.6599326599326599
+      }
+     ]
+    },
+    "temperature": {
+     "ece_10": 0.2095158440958923,
+     "ece_15": 0.20951584409589233,
+     "bins_10": [
+      {
+       "bin": 0,
+       "count": 8279,
+       "confidence": 0.03822276426396903,
+       "observed": 0.007005677014132142
+      },
+      {
+       "bin": 1,
+       "count": 3794,
+       "confidence": 0.14658327311421454,
+       "observed": 0.013442277279915656
+      },
+      {
+       "bin": 2,
+       "count": 2329,
+       "confidence": 0.24717285713440068,
+       "observed": 0.021468441391155002
+      },
+      {
+       "bin": 3,
+       "count": 1261,
+       "confidence": 0.3468221395295392,
+       "observed": 0.02696272799365583
+      },
+      {
+       "bin": 4,
+       "count": 863,
+       "confidence": 0.44659344541975765,
+       "observed": 0.04519119351100811
+      },
+      {
+       "bin": 5,
+       "count": 698,
+       "confidence": 0.5485098350166406,
+       "observed": 0.04011461318051576
+      },
+      {
+       "bin": 6,
+       "count": 665,
+       "confidence": 0.6504450884782358,
+       "observed": 0.06315789473684211
+      },
+      {
+       "bin": 7,
+       "count": 657,
+       "confidence": 0.7509757552009138,
+       "observed": 0.0624048706240487
+      },
+      {
+       "bin": 8,
+       "count": 616,
+       "confidence": 0.8482260886316572,
+       "observed": 0.09740259740259741
+      },
+      {
+       "bin": 9,
+       "count": 838,
+       "confidence": 0.9606337020612824,
+       "observed": 0.3747016706443914
+      }
+     ],
+     "bins_15": [
+      {
+       "bin": 0,
+       "count": 6714,
+       "confidence": 0.027798213648900803,
+       "observed": 0.005212987786714328
+      },
+      {
+       "bin": 1,
+       "count": 2975,
+       "confidence": 0.0987395880569962,
+       "observed": 0.01310924369747899
+      },
+      {
+       "bin": 2,
+       "count": 2384,
+       "confidence": 0.16451162861931454,
+       "observed": 0.014681208053691275
+      },
+      {
+       "bin": 3,
+       "count": 1600,
+       "confidence": 0.23090053089299198,
+       "observed": 0.016875
+      },
+      {
+       "bin": 4,
+       "count": 1204,
+       "confidence": 0.2959580766208941,
+       "observed": 0.029900332225913623
+      },
+      {
+       "bin": 5,
+       "count": 786,
+       "confidence": 0.3654375681074104,
+       "observed": 0.026717557251908396
+      },
+      {
+       "bin": 6,
+       "count": 587,
+       "confidence": 0.43001396073246473,
+       "observed": 0.039182282793867124
+      },
+      {
+       "bin": 7,
+       "count": 522,
+       "confidence": 0.4978870893209864,
+       "observed": 0.044061302681992334
+      },
+      {
+       "bin": 8,
+       "count": 452,
+       "confidence": 0.5662715766888368,
+       "observed": 0.046460176991150445
+      },
+      {
+       "bin": 9,
+       "count": 443,
+       "confidence": 0.6334624856483263,
+       "observed": 0.04740406320541761
+      },
+      {
+       "bin": 10,
+       "count": 436,
+       "confidence": 0.699882271900993,
+       "observed": 0.0779816513761468
+      },
+      {
+       "bin": 11,
+       "count": 443,
+       "confidence": 0.7678656959683651,
+       "observed": 0.06320541760722348
+      },
+      {
+       "bin": 12,
+       "count": 439,
+       "confidence": 0.8336136494070022,
+       "observed": 0.08428246013667426
+      },
+      {
+       "bin": 13,
+       "count": 377,
+       "confidence": 0.9016101113990659,
+       "observed": 0.14588859416445624
+      },
+      {
+       "bin": 14,
+       "count": 638,
+       "confidence": 0.974380734854755,
+       "observed": 0.44200626959247646
+      }
+     ]
+    },
+    "isotonic": {
+     "ece_10": 0.002371380763163923,
+     "ece_15": 0.0033476844611241502,
+     "bins_10": [
+      {
+       "bin": 0,
+       "count": 18308,
+       "confidence": 0.01875274180421462,
+       "observed": 0.017751802490714442
+      },
+      {
+       "bin": 1,
+       "count": 1280,
+       "confidence": 0.12762870136234805,
+       "observed": 0.12578125
+      },
+      {
+       "bin": 2,
+       "count": 82,
+       "confidence": 0.258130081300813,
+       "observed": 0.25609756097560976
+      },
+      {
+       "bin": 3,
+       "count": 5,
+       "confidence": 0.35417728348078403,
+       "observed": 0.4
+      },
+      {
+       "bin": 4,
+       "count": 72,
+       "confidence": 0.4389101577149274,
+       "observed": 0.3333333333333333
+      },
+      {
+       "bin": 5,
+       "count": 27,
+       "confidence": 0.5560896241134047,
+       "observed": 0.4074074074074074
+      },
+      {
+       "bin": 6,
+       "count": 80,
+       "confidence": 0.6342271840154468,
+       "observed": 0.5625
+      },
+      {
+       "bin": 7,
+       "count": 17,
+       "confidence": 0.7942567357781075,
+       "observed": 0.8235294117647058
+      },
+      {
+       "bin": 8,
+       "count": 30,
+       "confidence": 0.8745481085923005,
+       "observed": 0.9
+      },
+      {
+       "bin": 9,
+       "count": 99,
+       "confidence": 0.9568341632007412,
+       "observed": 0.8787878787878788
+      }
+     ],
+     "bins_15": [
+      {
+       "bin": 0,
+       "count": 18086,
+       "confidence": 0.01800508142488126,
+       "observed": 0.01730620369346456
+      },
+      {
+       "bin": 1,
+       "count": 1055,
+       "confidence": 0.10139403140814507,
+       "observed": 0.08436018957345971
+      },
+      {
+       "bin": 2,
+       "count": 447,
+       "confidence": 0.16572556802991303,
+       "observed": 0.18791946308724833
+      },
+      {
+       "bin": 3,
+       "count": 58,
+       "confidence": 0.25,
+       "observed": 0.2413793103448276
+      },
+      {
+       "bin": 4,
+       "count": 26,
+       "confidence": 0.2810029198517109,
+       "observed": 0.3076923076923077
+      },
+      {
+       "bin": 5,
+       "count": 3,
+       "confidence": 0.37715905597536775,
+       "observed": 0.3333333333333333
+      },
+      {
+       "bin": 6,
+       "count": 70,
+       "confidence": 0.4374768089053805,
+       "observed": 0.34285714285714286
+      },
+      {
+       "bin": 7,
+       "count": 4,
+       "confidence": 0.5055566217270808,
+       "observed": 0.0
+      },
+      {
+       "bin": 8,
+       "count": 25,
+       "confidence": 0.55881392385007,
+       "observed": 0.44
+      },
+      {
+       "bin": 9,
+       "count": 80,
+       "confidence": 0.6342271840154468,
+       "observed": 0.5625
+      },
+      {
+       "bin": 10,
+       "count": 1,
+       "confidence": 0.7023645082278263,
+       "observed": 1.0
+      },
+      {
+       "bin": 11,
+       "count": 16,
+       "confidence": 0.8,
+       "observed": 0.8125
+      },
+      {
+       "bin": 12,
+       "count": 1,
+       "confidence": 0.858887870055017,
+       "observed": 1.0
+      },
+      {
+       "bin": 13,
+       "count": 83,
+       "confidence": 0.9127529250941327,
+       "observed": 0.8554216867469879
+      },
+      {
+       "bin": 14,
+       "count": 45,
+       "confidence": 0.9854587724838747,
+       "observed": 0.9333333333333333
+      }
+     ]
+    }
+   }
+  },
+  "X": {
+   "evaluated_on": "test_period (n=20,000, natural fraud rate)",
+   "temperature_T": 0.5817745719501245,
+   "methods": {
+    "raw": {
+     "ece_10": 0.16233365915178435,
+     "ece_15": 0.16233365915178438,
+     "bins_10": [
+      {
+       "bin": 0,
+       "count": 8350,
+       "confidence": 0.051802670179885775,
+       "observed": 0.005149700598802395
+      },
+      {
+       "bin": 1,
+       "count": 4998,
+       "confidence": 0.1446324359221595,
+       "observed": 0.012404961984793917
+      },
+      {
+       "bin": 2,
+       "count": 2594,
+       "confidence": 0.245271683216049,
+       "observed": 0.025057825751734774
+      },
+      {
+       "bin": 3,
+       "count": 1311,
+       "confidence": 0.34486978068595436,
+       "observed": 0.04805491990846682
+      },
+      {
+       "bin": 4,
+       "count": 860,
+       "confidence": 0.4462378614863684,
+       "observed": 0.06162790697674419
+      },
+      {
+       "bin": 5,
+       "count": 560,
+       "confidence": 0.5483571887016296,
+       "observed": 0.08392857142857142
+      },
+      {
+       "bin": 6,
+       "count": 436,
+       "confidence": 0.6465669308507115,
+       "observed": 0.11009174311926606
+      },
+      {
+       "bin": 7,
+       "count": 360,
+       "confidence": 0.7481153421931797,
+       "observed": 0.1527777777777778
+      },
+      {
+       "bin": 8,
+       "count": 271,
+       "confidence": 0.8477511419141425,
+       "observed": 0.33210332103321033
+      },
+      {
+       "bin": 9,
+       "count": 260,
+       "confidence": 0.9541503557792077,
+       "observed": 0.7346153846153847
+      }
+     ],
+     "bins_15": [
+      {
+       "bin": 0,
+       "count": 5652,
+       "confidence": 0.03681639282363473,
+       "observed": 0.003538570417551309
+      },
+      {
+       "bin": 1,
+       "count": 4759,
+       "confidence": 0.09754381982136434,
+       "observed": 0.010926665265812145
+      },
+      {
+       "bin": 2,
+       "count": 2937,
+       "confidence": 0.16449707864213242,
+       "observed": 0.011235955056179775
+      },
+      {
+       "bin": 3,
+       "count": 1881,
+       "confidence": 0.231054238242269,
+       "observed": 0.022328548644338118
+      },
+      {
+       "bin": 4,
+       "count": 1239,
+       "confidence": 0.2969462406115728,
+       "observed": 0.031476997578692496
+      },
+      {
+       "bin": 5,
+       "count": 785,
+       "confidence": 0.364114158586332,
+       "observed": 0.05987261146496815
+      },
+      {
+       "bin": 6,
+       "count": 617,
+       "confidence": 0.4317965733077576,
+       "observed": 0.06158833063209076
+      },
+      {
+       "bin": 7,
+       "count": 436,
+       "confidence": 0.4972002675090361,
+       "observed": 0.06651376146788991
+      },
+      {
+       "bin": 8,
+       "count": 367,
+       "confidence": 0.5657950522789189,
+       "observed": 0.08991825613079019
+      },
+      {
+       "bin": 9,
+       "count": 318,
+       "confidence": 0.6329778026109971,
+       "observed": 0.11006289308176101
+      },
+      {
+       "bin": 10,
+       "count": 245,
+       "confidence": 0.700022689663634,
+       "observed": 0.11836734693877551
+      },
+      {
+       "bin": 11,
+       "count": 233,
+       "confidence": 0.7658034542599461,
+       "observed": 0.16738197424892703
+      },
+      {
+       "bin": 12,
+       "count": 191,
+       "confidence": 0.8326635229649968,
+       "observed": 0.28272251308900526
+      },
+      {
+       "bin": 13,
+       "count": 159,
+       "confidence": 0.8994590070262645,
+       "observed": 0.5157232704402516
+      },
+      {
+       "bin": 14,
+       "count": 181,
+       "confidence": 0.9710880494908075,
+       "observed": 0.8011049723756906
+      }
+     ]
+    },
+    "temperature": {
+     "ece_10": 0.10353834308173257,
+     "ece_15": 0.10353834308173257,
+     "bins_10": [
+      {
+       "bin": 0,
+       "count": 13924,
+       "confidence": 0.025417721880637154,
+       "observed": 0.007756391841424878
+      },
+      {
+       "bin": 1,
+       "count": 2162,
+       "confidence": 0.14241599129071195,
+       "observed": 0.03145235892691952
+      },
+      {
+       "bin": 2,
+       "count": 952,
+       "confidence": 0.2444807172743847,
+       "observed": 0.051470588235294115
+      },
+      {
+       "bin": 3,
+       "count": 608,
+       "confidence": 0.34615244085272195,
+       "observed": 0.05098684210526316
+      },
+      {
+       "bin": 4,
+       "count": 467,
+       "confidence": 0.44728946237501127,
+       "observed": 0.06423982869379015
+      },
+      {
+       "bin": 5,
+       "count": 348,
+       "confidence": 0.5495072943220687,
+       "observed": 0.06896551724137931
+      },
+      {
+       "bin": 6,
+       "count": 314,
+       "confidence": 0.6508579002843693,
+       "observed": 0.12101910828025478
+      },
+      {
+       "bin": 7,
+       "count": 303,
+       "confidence": 0.7484888457348371,
+       "observed": 0.09900990099009901
+      },
+      {
+       "bin": 8,
+       "count": 330,
+       "confidence": 0.8510385274706984,
+       "observed": 0.12121212121212122
+      },
+      {
+       "bin": 9,
+       "count": 592,
+       "confidence": 0.9638916718732821,
+       "observed": 0.5050675675675675
+      }
+     ],
+     "bins_15": [
+      {
+       "bin": 0,
+       "count": 12454,
+       "confidence": 0.018767822852758787,
+       "observed": 0.0073871848402119805
+      },
+      {
+       "bin": 1,
+       "count": 2428,
+       "confidence": 0.09516879210388844,
+       "observed": 0.018945634266886325
+      },
+      {
+       "bin": 2,
+       "count": 1204,
+       "confidence": 0.16363408604652152,
+       "observed": 0.03156146179401993
+      },
+      {
+       "bin": 3,
+       "count": 706,
+       "confidence": 0.2310051733042291,
+       "observed": 0.043909348441926344
+      },
+      {
+       "bin": 4,
+       "count": 466,
+       "confidence": 0.29837984762350556,
+       "observed": 0.060085836909871244
+      },
+      {
+       "bin": 5,
+       "count": 388,
+       "confidence": 0.3635867668513656,
+       "observed": 0.05412371134020619
+      },
+      {
+       "bin": 6,
+       "count": 328,
+       "confidence": 0.43242188509765406,
+       "observed": 0.06097560975609756
+      },
+      {
+       "bin": 7,
+       "count": 267,
+       "confidence": 0.49896700646656605,
+       "observed": 0.06741573033707865
+      },
+      {
+       "bin": 8,
+       "count": 220,
+       "confidence": 0.568427946884575,
+       "observed": 0.07272727272727272
+      },
+      {
+       "bin": 9,
+       "count": 208,
+       "confidence": 0.6348910313811216,
+       "observed": 0.11057692307692307
+      },
+      {
+       "bin": 10,
+       "count": 212,
+       "confidence": 0.7002797022891193,
+       "observed": 0.09905660377358491
+      },
+      {
+       "bin": 11,
+       "count": 197,
+       "confidence": 0.764694769210056,
+       "observed": 0.1218274111675127
+      },
+      {
+       "bin": 12,
+       "count": 225,
+       "confidence": 0.835251618346944,
+       "observed": 0.11555555555555555
+      },
+      {
+       "bin": 13,
+       "count": 235,
+       "confidence": 0.9025305082300904,
+       "observed": 0.20425531914893616
+      },
+      {
+       "bin": 14,
+       "count": 462,
+       "confidence": 0.9771435070393503,
+       "observed": 0.5735930735930735
+      }
+     ]
+    },
+    "isotonic": {
+     "ece_10": 0.0038247850138924747,
+     "ece_15": 0.00430529313923604,
+     "bins_10": [
+      {
+       "bin": 0,
+       "count": 18885,
+       "confidence": 0.01716406620237098,
+       "observed": 0.018797987821021975
+      },
+      {
+       "bin": 1,
+       "count": 446,
+       "confidence": 0.1516539320713245,
+       "observed": 0.11659192825112108
+      },
+      {
+       "bin": 2,
+       "count": 261,
+       "confidence": 0.24060659123452846,
+       "observed": 0.2222222222222222
+      },
+      {
+       "bin": 3,
+       "count": 140,
+       "confidence": 0.3584266713869269,
+       "observed": 0.42142857142857143
+      },
+      {
+       "bin": 4,
+       "count": 21,
+       "confidence": 0.5,
+       "observed": 0.5238095238095238
+      },
+      {
+       "bin": 5,
+       "count": 100,
+       "confidence": 0.5419232382806767,
+       "observed": 0.62
+      },
+      {
+       "bin": 6,
+       "count": 6,
+       "confidence": 0.6573909131803868,
+       "observed": 0.6666666666666666
+      },
+      {
+       "bin": 7,
+       "count": 9,
+       "confidence": 0.797587631926379,
+       "observed": 0.7777777777777778
+      },
+      {
+       "bin": 8,
+       "count": 101,
+       "confidence": 0.8499131792830211,
+       "observed": 0.8217821782178217
+      },
+      {
+       "bin": 9,
+       "count": 31,
+       "confidence": 1.0,
+       "observed": 0.8387096774193549
+      }
+     ],
+     "bins_15": [
+      {
+       "bin": 0,
+       "count": 18032,
+       "confidence": 0.01405345799624066,
+       "observed": 0.015694321206743567
+      },
+      {
+       "bin": 1,
+       "count": 1050,
+       "confidence": 0.08843279075806738,
+       "observed": 0.09142857142857143
+      },
+      {
+       "bin": 2,
+       "count": 249,
+       "confidence": 0.1827897953871659,
+       "observed": 0.11244979919678715
+      },
+      {
+       "bin": 3,
+       "count": 222,
+       "confidence": 0.23441306136286827,
+       "observed": 0.21621621621621623
+      },
+      {
+       "bin": 4,
+       "count": 62,
+       "confidence": 0.29064564401339615,
+       "observed": 0.25806451612903225
+      },
+      {
+       "bin": 5,
+       "count": 117,
+       "confidence": 0.36682328850422535,
+       "observed": 0.452991452991453
+      },
+      {
+       "bin": 6,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 7,
+       "count": 22,
+       "confidence": 0.501090331011178,
+       "observed": 0.5454545454545454
+      },
+      {
+       "bin": 8,
+       "count": 99,
+       "confidence": 0.5421044095537552,
+       "observed": 0.6161616161616161
+      },
+      {
+       "bin": 9,
+       "count": 6,
+       "confidence": 0.6573909131803868,
+       "observed": 0.6666666666666666
+      },
+      {
+       "bin": 10,
+       "count": 0,
+       "confidence": null,
+       "observed": null
+      },
+      {
+       "bin": 11,
+       "count": 9,
+       "confidence": 0.797587631926379,
+       "observed": 0.7777777777777778
+      },
+      {
+       "bin": 12,
+       "count": 59,
+       "confidence": 0.8221677588856237,
+       "observed": 0.7457627118644068
+      },
+      {
+       "bin": 13,
+       "count": 42,
+       "confidence": 0.8888888888888887,
+       "observed": 0.9285714285714286
+      },
+      {
+       "bin": 14,
+       "count": 31,
+       "confidence": 1.0,
+       "observed": 0.8387096774193549
+      }
+     ]
+    }
+   }
+  }
+ }
+}

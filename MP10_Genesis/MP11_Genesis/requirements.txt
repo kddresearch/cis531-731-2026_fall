@@ -1,0 +1,10 @@
+# PS 11 dashboard + security tests. Tested in a clean Python 3.10 env (DevContainer base) and on 3.13.
+# Full tested environment: results/requirements-lock.txt
+numpy==2.2.6
+pandas==2.3.2
+matplotlib==3.10.7
+pytest==8.4.2
+nbformat==5.10.4
+nbconvert==7.16.6
+ipykernel==6.30.1
+jupyter==1.1.1
